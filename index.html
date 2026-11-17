@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="hIHVll_koOUKK9IiY8bpHKhoCjGuho9A2og-G_AI2Wk">
 <title>Valentin Ratigniet — Data Analyst / Data Engineer</title>
-<meta name="description" content="Portfolio data de 25 projets bout en bout — SQL, dbt, Power BI, BigQuery, R, RAG. Chaque projet : problème métier, méthode, résultat chiffré.">
+<meta name="description" content="Portfolio data de 26 projets bout en bout — SQL, dbt, Power BI, BigQuery, R, RAG. Chaque projet : problème métier, méthode, résultat chiffré.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Valentin Ratigniet — Data Analyst / Data Engineer">
-<meta property="og:description" content="Portfolio data de 25 projets bout en bout — SQL, dbt, Power BI, BigQuery, R, RAG. Chaque projet : problème métier, méthode, résultat chiffré.">
+<meta property="og:description" content="Portfolio data de 26 projets bout en bout — SQL, dbt, Power BI, BigQuery, R, RAG. Chaque projet : problème métier, méthode, résultat chiffré.">
 <meta property="og:url" content="https://valentinratigniet-byte.github.io/">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:image" content="https://valentinratigniet-byte.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Valentin Ratigniet, Data Analyst / Data Engineer, 25 projets">
+<meta property="og:image:alt" content="Valentin Ratigniet, Data Analyst / Data Engineer, 26 projets">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://valentinratigniet-byte.github.io/">
 <script type="application/ld+json">
@@ -274,7 +274,7 @@
   <h1 class="name">Valentin Ratigniet</h1>
   <p class="hero-lede">
     Profil hybride — culture financière (Master Économie Appliquée + alternance Business
-    Analyst) et ingénierie de données. 25 projets qui ne sont pas une collection isolée :
+    Analyst) et ingénierie de données. 26 projets qui ne sont pas une collection isolée :
     un écosystème connecté où chaque brique réutilise la précédente.
   </p>
   <div class="hero-actions">
@@ -319,7 +319,7 @@
 
 <section id="ecosysteme">
   <div class="eyebrow reveal">Comment ça s'articule</div>
-  <h2 class="reveal">Un socle, pas 25 projets isolés</h2>
+  <h2 class="reveal">Un socle, pas 26 projets isolés</h2>
   <p class="section-lede reveal">
     Chaque flèche ci-dessous est une vraie dépendance technique, pas un simple ordre de
     lecture. La base du Projet 07 irrigue six autres projets du portfolio.
@@ -347,7 +347,7 @@
 <section class="alt" id="projets">
   <div class="inner">
     <div class="eyebrow reveal">Le portfolio</div>
-    <h2 class="reveal">25 projets, classés par compétence dominante</h2>
+    <h2 class="reveal">26 projets, classés par compétence dominante</h2>
     <p class="section-lede reveal">
       Chaque carte : le problème posé, la méthode, un résultat chiffré — jamais une
       affirmation sans preuve. <span class="featured-pill" style="vertical-align:1px;">★ vedette</span>
@@ -385,6 +385,10 @@
 
 <script>
 const PROJECTS = [
+  {n:'27', cat:'analyst', title:"Qualité de l'air à Lille, à météo égale", tag:'Data Analyst', featured:true,
+   problem:"Une concentration de NO₂ qui baisse peut traduire une politique efficace… ou une année pluvieuse. Juger la ZFE sur la série brute mène à de fausses conclusions.",
+   result:"2 146 jours de mesures horaires réelles normalisées de la météo (rmweather, R² 77-85 %) : NO₂ −3,3 %/an à météo égale le long du trafic ; une « hausse » des particules de +15 % en 2025 qui n'était que la météo (−2 % à météo égale) ; aucun effet net mesurable de la ZFE à ce stade ; note d'analyse de 3 pages.",
+   tech:['Python','DuckDB','dbt','R','rmweather'], repo:'projet-27-qualite-air-mel'},
   {n:'26', cat:'engineer', title:'Migration Oracle → SQL Server (SSIS, Excel VBA)', tag:'Data Engineer', featured:true,
    problem:"Une PME agroalimentaire migre le reporting de son ERP Oracle vers un entrepôt SQL Server ; son contrôle de gestion travaille dans Excel. Une migration n'est finie que si les chiffres arrivent intacts.",
    result:"506/506 valeurs identiques entre Oracle et SQL Server ; la recette a démasqué une perte silencieuse de 17 % des commandes par la source ODBC de SSIS ; paquet SSIS incrémental (45 s complet, 3,5 s par jour), dimension client SCD2, classeur VBA actualisable avec export PDF.",
