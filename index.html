@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="hIHVll_koOUKK9IiY8bpHKhoCjGuho9A2og-G_AI2Wk">
 <title>Valentin Ratigniet — Data Analyst / Data Engineer</title>
-<meta name="description" content="Portfolio data de 26 projets bout en bout — SQL, dbt, Power BI, BigQuery, R, RAG. Chaque projet : problème métier, méthode, résultat chiffré.">
+<meta name="description" content="Portfolio data de 27 projets bout en bout — SQL, dbt, Power BI, BigQuery, R, RAG. Chaque projet : problème métier, méthode, résultat chiffré.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Valentin Ratigniet — Data Analyst / Data Engineer">
-<meta property="og:description" content="Portfolio data de 26 projets bout en bout — SQL, dbt, Power BI, BigQuery, R, RAG. Chaque projet : problème métier, méthode, résultat chiffré.">
+<meta property="og:description" content="Portfolio data de 27 projets bout en bout — SQL, dbt, Power BI, BigQuery, R, RAG. Chaque projet : problème métier, méthode, résultat chiffré.">
 <meta property="og:url" content="https://valentinratigniet-byte.github.io/">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:image" content="https://valentinratigniet-byte.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Valentin Ratigniet, Data Analyst / Data Engineer, 26 projets">
+<meta property="og:image:alt" content="Valentin Ratigniet, Data Analyst / Data Engineer, 27 projets">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://valentinratigniet-byte.github.io/">
 <script type="application/ld+json">
@@ -275,7 +275,7 @@
   <h1 class="name">Valentin Ratigniet</h1>
   <p class="hero-lede">
     Profil hybride — culture financière (Master Économie Appliquée + alternance Business
-    Analyst) et ingénierie de données. 26 projets qui ne sont pas une collection isolée :
+    Analyst) et ingénierie de données. 27 projets qui ne sont pas une collection isolée :
     un écosystème connecté où chaque brique réutilise la précédente.
   </p>
   <div class="hero-actions">
@@ -285,8 +285,8 @@
     <a class="btn btn-ghost" href="https://github.com/valentinratigniet-byte">GitHub ↗</a>
   </div>
   <div class="hero-stats">
-    <div class="hstat"><div class="n" data-count="25">25</div><div class="l">projets bout en bout</div></div>
-    <div class="hstat"><div class="n" data-count="23" data-suffix="/25">23/25</div><div class="l">avec CI vérifiée</div></div>
+    <div class="hstat"><div class="n" data-count="27">27</div><div class="l">projets bout en bout</div></div>
+    <div class="hstat"><div class="n" data-count="26" data-suffix="/27">26/27</div><div class="l">avec CI vérifiée</div></div>
     <div class="hstat"><div class="n" data-count="4">4</div><div class="l">domaines couverts</div></div>
     <div class="hstat"><div class="n" data-count="1" data-suffix=" an">1 an</div><div class="l">d'alternance Business Analyst</div></div>
   </div>
@@ -335,7 +335,7 @@
 
 <section id="ecosysteme">
   <div class="eyebrow reveal">Comment ça s'articule</div>
-  <h2 class="reveal">Un socle, pas 26 projets isolés</h2>
+  <h2 class="reveal">Un socle, pas 27 projets isolés</h2>
   <p class="section-lede reveal">
     Chaque flèche ci-dessous est une vraie dépendance technique, pas un simple ordre de
     lecture. La base du Projet 07 irrigue six autres projets du portfolio.
@@ -363,7 +363,7 @@
 <section class="alt" id="projets">
   <div class="inner">
     <div class="eyebrow reveal">Le portfolio</div>
-    <h2 class="reveal">26 projets, classés par compétence dominante</h2>
+    <h2 class="reveal">27 projets, classés par compétence dominante</h2>
     <p class="section-lede reveal">
       Chaque carte : le problème posé, la méthode, un résultat chiffré — jamais une
       affirmation sans preuve. <span class="featured-pill" style="vertical-align:1px;">★ vedette</span>
@@ -402,6 +402,10 @@
 
 <script>
 const PROJECTS = [
+  {n:'30', cat:'analyst', title:'Un tableau de bord, trois outils (Tableau, Data Studio, Qlik)', tag:'Data Analyst', featured:true,
+   problem:"Un observatoire régional des urgences doit choisir l'outil de son tableau de bord. Comparer des démonstrations ne dit pas quel outil affiche les bons chiffres, à quel coût et avec quel partage.",
+   result:"Le même tableau de bord construit dans Tableau Public, Data Studio (BigQuery) et Qlik Cloud, contrôlé contre 10 chiffres de référence : Qlik 10/10, Data Studio 6/10, Tableau 5/10 ; classeur Tableau généré par script, app Qlik construite par l'API ; note de décision d'une page (Data Studio tant que les données sont ouvertes, Qlik dès qu'il faut une sécurité par ligne).",
+   tech:['Tableau','Data Studio','BigQuery','Qlik Sense','Python'], repo:'projet-30-trois-outils-bi'},
   {n:'27', cat:'analyst', title:"Qualité de l'air à Lille, à météo égale", tag:'Data Analyst', featured:true,
    problem:"Une concentration de NO₂ qui baisse peut traduire une politique efficace… ou une année pluvieuse. Juger la ZFE sur la série brute mène à de fausses conclusions.",
    result:"2 146 jours de mesures horaires réelles normalisées de la météo (rmweather, R² 77-85 %) : NO₂ −3,3 %/an à météo égale le long du trafic ; une « hausse » des particules de +15 % en 2025 qui n'était que la météo (−2 % à météo égale) ; aucun effet net mesurable de la ZFE à ce stade ; note d'analyse de 3 pages.",
