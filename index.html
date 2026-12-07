@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="hIHVll_koOUKK9IiY8bpHKhoCjGuho9A2og-G_AI2Wk">
-<title>Valentin Ratigniet — Data Analyst / Data Engineer</title>
-<meta name="description" content="Portfolio data de 30 projets bout en bout — SQL, dbt, Power BI, BigQuery, R, machine learning, RAG. Chaque projet : problème métier, méthode, résultat chiffré.">
+<title>Valentin Ratigniet — Contrôle de gestion et data</title>
+<meta name="description" content="Contrôle de gestion, data analyst, business analyst, data engineer : 30 projets publiés, chacun avec sa question métier, sa méthode et un résultat vérifié. Master 2 Économie appliquée, 15 mois d'alternance.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Valentin Ratigniet — Data Analyst / Data Engineer">
-<meta property="og:description" content="Portfolio data de 30 projets bout en bout — SQL, dbt, Power BI, BigQuery, R, machine learning, RAG. Chaque projet : problème métier, méthode, résultat chiffré.">
+<meta property="og:title" content="Valentin Ratigniet — Contrôle de gestion et data">
+<meta property="og:description" content="30 projets publiés, chacun avec sa question métier, sa méthode et un résultat vérifié.">
 <meta property="og:url" content="https://valentinratigniet-byte.github.io/">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:image" content="https://valentinratigniet-byte.github.io/og.png">
@@ -18,671 +18,714 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://valentinratigniet-byte.github.io/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Valentin Ratigniet","jobTitle":"Data Analyst / Data Engineer","url":"https://valentinratigniet-byte.github.io/","sameAs":["https://github.com/valentinratigniet-byte","https://www.linkedin.com/in/valentin-ratigniet-915272360"],"knowsAbout":["SQL","dbt","Power BI","BigQuery","R","Python"]}
+{"@context":"https://schema.org","@type":"Person","name":"Valentin Ratigniet","jobTitle":"Contrôleur de gestion / Data Analyst","url":"https://valentinratigniet-byte.github.io/","sameAs":["https://github.com/valentinratigniet-byte","https://www.linkedin.com/in/valentin-ratigniet-915272360"],"knowsAbout":["Contrôle de gestion","SQL","dbt","Power BI","Power Query","BigQuery","R","Python"]}
 </script>
-<meta name="theme-color" content="#137A8B">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23137A8B'/%3E%3Ctext x='32' y='45' font-family='monospace' font-size='34' font-weight='700' fill='%23E4A93C' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D5F6C'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23FFFFFF'%3EVR%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap');
+@font-face{font-family:"Source Serif 4";font-weight:200 900;font-display:swap;src:url("fonts/source-serif-4-latin.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:200 900;font-display:swap;src:url("fonts/source-sans-3-latin.woff2") format("woff2")}
+:root{
+  --papier:#FFFFFF; --encre:#1A2224; --gris:#4D5859; --filet:#D5DCDC; --accent:#0D5F6C; --accent-clair:#DDE9E7;
+  --serif:"Source Serif 4",Georgia,serif; --sans:"Source Sans 3","Segoe UI",sans-serif;
+  --large:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px;scrollbar-color:var(--gris) var(--papier)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--papier);color:var(--encre);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums lining-nums}
+::selection{background:var(--accent);color:var(--papier)}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0 0 .9em;max-width:68ch}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.page{max-width:var(--large);margin:0 auto;padding:0 28px}
 
-  :root{
-    --petrol:#137A8B;
-    --petrol-deep:#0C5563;
-    --petrol-soft:#A9CCD3;
-    --amber:#E4A93C;
-    --copper:#B4763B;
-    --ink:#1C2733;
-    --slate:#5E6B7A;
-    --line:#DCE2E8;
-    --bg:#F4F6F8;
-    --card:#FFFFFF;
-    --good:#2FA36B;
-    --warn:#E8A13A;
-    --bad:#D9534F;
-    --text:var(--ink);
-    --text-soft:var(--slate);
-    --accent:var(--petrol);
-    --accent-deep:var(--petrol-deep);
-    --cat-analyst:var(--petrol);
-    --cat-ba:var(--amber);
-    --cat-engineer:var(--petrol-deep);
-    --cat-ai:var(--copper);
-    --shadow: 0 1px 2px rgba(20,34,38,.04), 0 8px 24px rgba(20,34,38,.06);
-  }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --bg:#0E1519; --card:#17212A; --text:#E7ECF1; --text-soft:#93A0AB;
-      --line:#26323C; --accent:#3BA7B8; --accent-deep:#7FD4E0;
-      --amber:#EBB24E; --copper:#C98A50; --good:#45C78D; --warn:#EBB24E; --bad:#F0685E;
-      --petrol-deep:#5FB9C9;
-      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 28px rgba(0,0,0,.35);
-    }
-  }
-  :root[data-theme="dark"]{
-    --bg:#0E1519; --card:#17212A; --text:#E7ECF1; --text-soft:#93A0AB;
-    --line:#26323C; --accent:#3BA7B8; --accent-deep:#7FD4E0;
-    --amber:#EBB24E; --copper:#C98A50; --good:#45C78D; --warn:#EBB24E; --bad:#F0685E;
-    --petrol-deep:#5FB9C9;
-    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 28px rgba(0,0,0,.35);
-  }
+/* En-tête */
+header{position:sticky;top:0;z-index:5;background:var(--papier);border-bottom:1px solid var(--filet)}
+header .page{display:flex;align-items:baseline;justify-content:space-between;gap:24px;padding-top:14px;padding-bottom:14px}
+.marque{font-family:var(--serif);font-weight:600;font-size:1.125rem;color:var(--encre);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+nav a{color:var(--gris);text-decoration:none;font-size:1rem;white-space:nowrap;padding:4px 0}
+nav a:hover,nav a[aria-current]{color:var(--encre);text-decoration:underline}
 
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{margin:0; background:var(--bg); color:var(--text);
-    font-family:"Manrope", ui-sans-serif, system-ui, sans-serif; line-height:1.55;
-    -webkit-font-smoothing:antialiased;}
-  .mono{font-family:"Fira Code", ui-monospace, Consolas, monospace;}
-  a{color:inherit;}
-  img{max-width:100%;}
-  ::selection{background:var(--amber); color:#1a1a1a;}
+/* Ouverture */
+.ouverture{padding:88px 0 64px;border-bottom:1px solid var(--encre)}
+.ouverture h1{font-size:clamp(2.75rem,6.5vw,5rem);letter-spacing:-.025em;line-height:1.02}
+.ouverture .titre{font-family:var(--serif);font-size:clamp(1.375rem,2.6vw,1.875rem);line-height:1.3;font-weight:400;margin:22px 0 26px;max-width:30ch}
+.ouverture .lede{font-size:1.1875rem;color:var(--gris);max-width:62ch}
+.faits{display:flex;flex-wrap:wrap;gap:6px 28px;margin:26px 0 34px;padding:0;list-style:none;font-size:1rem}
+.faits li{color:var(--gris)} .faits strong{color:var(--encre);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.bouton{display:inline-block;background:var(--accent);color:var(--papier);text-decoration:none;font-weight:600;padding:12px 22px;border:1px solid var(--accent)}
+.bouton:hover{background:var(--encre);border-color:var(--encre)}
+.actions a:not(.bouton){font-weight:600}
 
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto;}
-    *{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important;}
-  }
+/* Sections : filet, titre à gauche, contenu à droite */
+.bloc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:28px 56px;padding:72px 0;border-bottom:1px solid var(--filet)}
+.bloc>h2{font-size:clamp(1.625rem,2.6vw,2.125rem)}
+.bloc>h2 small{display:block;font:400 1rem/1.5 var(--sans);color:var(--gris);margin-top:10px;letter-spacing:0}
+@media (max-width:640px){header .page{flex-wrap:wrap;gap:2px 18px}}
+@media (max-width:860px){.bloc{grid-template-columns:1fr;padding:52px 0}.ouverture{padding:56px 0 44px}}
 
-  /* ---- scroll progress ---- */
-  #progress{position:fixed; top:0; left:0; height:2.5px; width:0%; z-index:100;
-    background:linear-gradient(90deg, var(--accent), var(--amber));
-    transition:width .08s linear;}
+/* Vitrine par métier */
+[role=tablist]{display:flex;flex-wrap:wrap;gap:0;border-bottom:1px solid var(--encre);margin-bottom:34px}
+[role=tab]{font:600 1.0625rem/1.2 var(--sans);color:var(--gris);background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:12px 18px 12px 0;margin-right:18px;cursor:pointer}
+[role=tab]:hover{color:var(--encre)}
+[role=tab][aria-selected=true]{color:var(--encre);border-bottom-color:var(--accent)}
+.panneau h3{font-size:1.75rem;margin-bottom:12px}
+.js .panneau h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.panneau+.panneau{margin-top:56px}
+.js .panneau+.panneau{margin-top:0}
+.panneau .intro{font-size:1.125rem;margin-bottom:30px}
+.panneau:focus{outline:none}
+.vedette{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:8px 36px;padding:26px 0;border-top:1px solid var(--filet)}
+.vedette h4{font-size:1.4375rem;margin-bottom:8px}
+.vedette p{color:var(--gris)}
+.chiffre{margin:0}
+.fig{display:block;font-family:var(--serif);font-size:2.375rem;line-height:1.05;color:var(--accent);font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+.leg{display:block;font-size:.9375rem;color:var(--gris);margin-top:6px;line-height:1.45}
+.num{display:block;font:600 .875rem/1.4 var(--sans);color:var(--gris);letter-spacing:.02em;margin-bottom:4px}
+.liens{margin:0;display:flex;flex-wrap:wrap;gap:4px 22px;font-weight:600}
+.voir{margin:22px 0 0;font-weight:600}
+@media (max-width:640px){.vedette{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){.js .panneau:not([hidden]){animation:apparait .35s cubic-bezier(.16,1,.3,1)}}
+@keyframes apparait{from{opacity:0;transform:translateY(6px)}}
 
-  /* ---- reveal : content is visible at rest always; JS only adds a short
-     settle-in slide (transform, never opacity) if it loads in time ---- */
-  .reveal{transform:translateY(10px); transition:transform .5s ease;}
-  .reveal.in{transform:translateY(0);}
+/* Index des projets */
+.filtres{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filtres button{font:600 .9375rem/1 var(--sans);color:var(--encre);background:transparent;border:1px solid var(--filet);padding:10px 14px;cursor:pointer}
+.filtres button:hover{border-color:var(--encre)}
+.filtres button[aria-pressed=true]{background:var(--encre);border-color:var(--encre);color:var(--papier)}
+.filtres .n{color:inherit;opacity:.75;margin-left:6px;font-weight:400}
+.projet{border-top:1px solid var(--filet)}
+.projet:last-of-type{border-bottom:1px solid var(--filet)}
+.projet summary{display:grid;grid-template-columns:7.5rem minmax(0,1fr) auto;gap:4px 20px;align-items:baseline;padding:16px 0;cursor:pointer;list-style:none}
+.projet summary::-webkit-details-marker{display:none}
+.projet summary .num{margin:0}
+.projet summary .titre{font-family:var(--serif);font-size:1.1875rem;font-weight:600;line-height:1.3}
+.projet summary .tag{font-size:.9375rem;color:var(--gris);text-align:right}
+.projet summary:hover .titre{color:var(--accent)}
+.projet[open] summary .titre{color:var(--accent)}
+.projet .corps{padding:0 0 22px 7.5rem;margin-left:20px}
+.projet .corps p{color:var(--gris)} .projet .corps strong{color:var(--encre)}
+.outils{font-size:.9375rem}
+@media (max-width:640px){.projet summary{grid-template-columns:1fr}.projet summary .tag{text-align:left}.projet .corps{padding-left:0;margin-left:0}}
 
-  /* ---- nav ---- */
-  nav{
-    position:sticky; top:0; z-index:20;
-    background:color-mix(in srgb, var(--bg) 86%, transparent);
-    backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line);
-  }
-  .nav-inner{max-width:1120px; margin:0 auto; padding:14px 28px;
-    display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;}
-  .brand{font-family:"Fira Code",monospace; font-weight:600; font-size:15px; color:var(--text);
-    text-decoration:none; display:flex; align-items:center; gap:8px;}
-  .brand .dot{width:9px; height:9px; border-radius:50%; background:var(--amber); display:inline-block;
-    box-shadow:0 0 0 4px color-mix(in srgb, var(--amber) 20%, transparent); animation:pulse 2.4s ease-in-out infinite;}
-  @keyframes pulse{0%,100%{box-shadow:0 0 0 4px color-mix(in srgb, var(--amber) 20%, transparent);}
-    50%{box-shadow:0 0 0 7px color-mix(in srgb, var(--amber) 8%, transparent);}}
-  .nav-links{display:flex; gap:26px; font-size:14px;}
-  .nav-links a{text-decoration:none; color:var(--text-soft); font-weight:500; position:relative; padding-bottom:2px;}
-  .nav-links a::after{content:""; position:absolute; left:0; right:100%; bottom:-3px; height:2px;
-    background:var(--accent); transition:right .25s ease;}
-  .nav-links a:hover{color:var(--text);}
-  .nav-links a.active{color:var(--accent);}
-  .nav-links a.active::after{right:0;}
+/* Tableaux sobres */
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:16px 0;border-top:1px solid var(--filet)}
+th{width:32%;padding-right:28px;font-weight:600}
+td p:last-child{margin-bottom:0}
+th .date{display:block;font-weight:400;color:var(--gris);margin-top:4px}
+@media (max-width:640px){th,td{display:block;width:100%}td{border-top:0;padding-top:0}}
+.methode p{max-width:68ch}
 
-  /* ---- hero ---- */
-  .hero{max-width:1120px; margin:0 auto; padding:76px 28px 44px; position:relative;}
-  .hero-canvas-wrap{position:absolute; inset:-20px 0 auto 0; height:480px; z-index:0; overflow:hidden;
-    -webkit-mask-image:linear-gradient(to bottom, black 55%, transparent 96%);
-    mask-image:linear-gradient(to bottom, black 55%, transparent 96%);}
-  #netcanvas{width:100%; height:100%; display:block;}
-  .hero > *{position:relative; z-index:1;}
-  .kicker{font-family:"Fira Code",monospace; font-size:13px; font-weight:500;
-    color:var(--accent); letter-spacing:.04em; margin-bottom:16px; display:flex; align-items:center; gap:8px;}
-  .kicker .lit{width:7px; height:7px; border-radius:50%; background:var(--amber); display:inline-block;}
-  h1.name{font-size:clamp(36px,5.6vw,58px); font-weight:800; line-height:1.06; margin:0 0 16px;
-    text-wrap:balance; letter-spacing:-.015em;}
-  .hero-lede{font-size:18px; color:var(--text-soft); max-width:62ch; margin:0 0 30px;}
-  .hero-actions{display:flex; gap:12px; flex-wrap:wrap; margin-bottom:40px;}
-  .btn{font-family:"Fira Code",monospace; font-size:13.5px; font-weight:500;
-    padding:12px 22px; border-radius:7px; text-decoration:none; display:inline-flex; align-items:center; gap:8px;
-    border:1px solid transparent; transition:transform .15s ease, box-shadow .15s ease, background .15s ease;}
-  .btn-primary{background:var(--accent); color:#fff; box-shadow:0 1px 2px rgba(0,0,0,.08);}
-  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 8px 20px color-mix(in srgb, var(--accent) 35%, transparent);}
-  .btn-ghost{background:var(--card); color:var(--text); border-color:var(--line);}
-  .btn-ghost:hover{transform:translateY(-2px); border-color:var(--accent); box-shadow:var(--shadow);}
-
-  .hero-stats{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line);
-    border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:var(--shadow);}
-  .hstat{background:var(--card); padding:20px 20px; transition:background .2s ease;}
-  .hstat:hover{background:color-mix(in srgb, var(--accent) 5%, var(--card));}
-  .hstat .n{font-family:"Fira Code",monospace; font-weight:600; font-size:28px; color:var(--accent-deep);
-    font-variant-numeric:tabular-nums;}
-  .hstat .l{font-size:12.5px; color:var(--text-soft); margin-top:3px;}
-
-  /* ---- section shell ---- */
-  section{max-width:1120px; margin:0 auto; padding:72px 28px;}
-  section.alt{background:var(--card); max-width:none; border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-  section.alt > .inner{max-width:1120px; margin:0 auto; padding:0 28px;}
-  .eyebrow{font-family:"Fira Code",monospace; font-size:12px; font-weight:600; letter-spacing:.08em;
-    text-transform:uppercase; color:var(--accent); margin-bottom:10px;}
-  h2{font-size:clamp(23px,3vw,32px); font-weight:800; margin:0 0 14px; letter-spacing:-.015em; text-wrap:balance;}
-  .section-lede{font-size:15.5px; color:var(--text-soft); max-width:68ch; margin:0 0 36px;}
-
-  /* ---- ecosystem diagram (org-chart style) ---- */
-  .eco{margin-top:12px;}
-  .eco-root{
-    background:linear-gradient(135deg, var(--amber), color-mix(in srgb, var(--amber) 75%, var(--copper)));
-    color:#1a1408; border-radius:9px; padding:17px 22px;
-    max-width:360px; margin:0 auto; font-family:"Fira Code",monospace; font-size:13.5px; font-weight:600;
-    text-align:center; box-shadow:0 10px 26px color-mix(in srgb, var(--amber) 35%, transparent);
-  }
-  .eco-rail-wrap{max-width:920px; margin:0 auto; padding-top:28px; position:relative;}
-  .eco-rail-wrap::before{
-    content:""; position:absolute; top:0; left:50%; width:1px; height:28px;
-    background:var(--line); transform:translateX(-0.5px);
-  }
-  .eco-row{display:grid; grid-template-columns:repeat(auto-fit,minmax(148px,1fr)); gap:16px;
-    border-top:1px solid var(--line); padding-top:0; position:relative;}
-  .eco-node{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:13px 15px;
-    font-size:13px; position:relative; transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;}
-  .eco-node::before{
-    content:""; position:absolute; top:-17px; left:50%; width:1px; height:17px; background:var(--line);
-  }
-  .eco-node:hover{transform:translateY(-3px); border-color:var(--accent); box-shadow:var(--shadow);}
-  .eco-node b{display:block; font-family:"Fira Code",monospace; font-size:12.5px; color:var(--accent-deep); margin-bottom:4px;}
-  .eco-node span{color:var(--text-soft); font-size:12px;}
-  .eco-caption{font-size:13.5px; color:var(--text-soft); margin-top:26px; max-width:64ch;}
-
-  /* ---- filters ---- */
-  .filters{display:flex; gap:9px; flex-wrap:wrap; margin-bottom:30px;}
-  .filter-btn{font-family:"Fira Code",monospace; font-size:12.5px; font-weight:500;
-    padding:9px 16px; border-radius:20px; border:1px solid var(--line); background:var(--card);
-    color:var(--text-soft); cursor:pointer; transition:all .15s ease; display:inline-flex; align-items:center; gap:7px;}
-  .filter-btn .dot{width:6px; height:6px; border-radius:50%; background:var(--catcolor, var(--text-soft));}
-  .filter-btn .count{opacity:.65; font-size:11px;}
-  .filter-btn:hover{border-color:var(--accent); transform:translateY(-1px);}
-  .filter-btn.active{background:var(--text); color:var(--bg); border-color:var(--text);}
-  .filter-btn.active .dot{background:var(--bg);}
-
-  /* ---- project grid ---- */
-  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:18px;}
-  .pcard{background:var(--card); border:1px solid var(--line); border-left:3px solid var(--catcolor,var(--line));
-    border-radius:10px; padding:22px; display:flex; flex-direction:column; gap:12px; position:relative;
-    transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;}
-  .pcard.enter{animation:cardIn .35s ease both;}
-  .pcard:hover{transform:translateY(-4px); box-shadow:var(--shadow); border-color:color-mix(in srgb, var(--catcolor,var(--accent)) 55%, var(--line));}
-  @keyframes cardIn{from{transform:translateY(10px);} to{transform:translateY(0);}}
-  .pcard.featured{background:linear-gradient(180deg, color-mix(in srgb, var(--amber) 6%, var(--card)), var(--card) 40%);}
-  .pcard-top{display:flex; align-items:flex-start; justify-content:space-between; gap:10px;}
-  .pcard-num{font-family:"Fira Code",monospace; font-size:12px; color:var(--text-soft); font-weight:600;}
-  .featured-pill{font-family:"Fira Code",monospace; font-size:10px; font-weight:700; letter-spacing:.05em;
-    text-transform:uppercase; color:#1a1408; background:linear-gradient(135deg, var(--amber), color-mix(in srgb, var(--amber) 70%, var(--copper)));
-    padding:3px 9px; border-radius:20px; display:inline-flex; align-items:center; gap:4px;}
-  .pcard h3{font-size:16.5px; font-weight:700; margin:0; line-height:1.32;}
-  .pcard .cat-tag{font-family:"Fira Code",monospace; font-size:10.5px; font-weight:600; letter-spacing:.04em;
-    text-transform:uppercase; color:var(--catcolor,var(--accent));
-    background:color-mix(in srgb, var(--catcolor,var(--accent)) 14%, transparent);
-    padding:3px 8px; border-radius:4px; display:inline-block; width:fit-content;}
-  .pcard p{font-size:13.5px; color:var(--text-soft); margin:0; line-height:1.58;}
-  .pcard .result{font-size:13px; color:var(--good); font-weight:600; margin-top:2px; line-height:1.5;}
-  .pcard .result::before{content:"↳ "; opacity:.6;}
-  .pcard-tech{display:flex; flex-wrap:wrap; gap:6px; margin-top:auto; padding-top:4px;}
-  .pcard-tech span{font-family:"Fira Code",monospace; font-size:10.5px; color:var(--text-soft);
-    background:var(--bg); border:1px solid var(--line); padding:3px 7px; border-radius:4px;}
-  .pcard-links{display:flex; gap:16px; margin-top:2px; font-family:"Fira Code",monospace; font-size:12.5px;}
-  .pcard-links a{color:var(--accent); text-decoration:none; font-weight:500; transition:opacity .15s ease;}
-  .pcard-links a:hover{opacity:.7;}
-
-  /* ---- practices table ---- */
-  table.practices{width:100%; border-collapse:collapse; font-size:14px; margin-top:4px;}
-  table.practices tr{transition:background .15s ease;}
-  table.practices tr:hover{background:color-mix(in srgb, var(--accent) 4%, transparent);}
-  table.practices td{padding:17px 12px; border-top:1px solid var(--line); vertical-align:top;}
-  table.practices tr:first-child td{border-top:none;}
-  table.practices td.p-name{font-weight:700; width:26%; padding-left:0; color:var(--text);}
-  table.practices td.p-desc{color:var(--text-soft); padding-right:0;}
-
-  /* ---- footer ---- */
-  footer{border-top:1px solid var(--line); padding:44px 28px 36px;}
-  .footer-inner{max-width:1120px; margin:0 auto; display:flex; justify-content:space-between;
-    align-items:center; flex-wrap:wrap; gap:16px;}
-  .footer-inner .mono{font-size:12.5px; color:var(--text-soft);}
-  .footer-links{display:flex; gap:20px;}
-  .footer-links a{text-decoration:none; color:var(--text-soft); font-size:13px; font-weight:500; transition:color .15s ease;}
-  .footer-links a:hover{color:var(--accent);}
-
-  #totop{position:fixed; right:24px; bottom:24px; width:42px; height:42px; border-radius:50%;
-    background:var(--card); border:1px solid var(--line); display:flex; align-items:center; justify-content:center;
-    color:var(--text); text-decoration:none; box-shadow:var(--shadow); opacity:0; pointer-events:none;
-    transition:opacity .25s ease, transform .2s ease; z-index:19;}
-  #totop.show{opacity:1; pointer-events:auto;}
-  #totop:hover{transform:translateY(-3px); border-color:var(--accent);}
-
-  @media (max-width:640px){
-    .hero-stats{grid-template-columns:1fr 1fr;}
-    .nav-links{display:none;}
-    .hero-canvas-wrap{height:340px;}
-  }
+/* Pied */
+footer{padding:56px 0 64px}
+footer .page{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:28px 56px}
+footer h2{font-size:clamp(1.625rem,2.6vw,2.125rem)}
+footer ul{list-style:none;margin:0 0 28px;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;font-weight:600;font-size:1.0625rem}
+footer .legal{font-size:.9375rem;color:var(--gris)}
+@media (max-width:860px){footer .page{grid-template-columns:1fr}}
+@media print{header,.filtres,[role=tablist]{display:none}.panneau[hidden]{display:block!important}details.projet>.corps{display:block}}
 </style>
 </head>
 <body>
 
-<div id="progress"></div>
-
-<nav>
-  <div class="nav-inner">
-    <a class="brand" href="#top"><span class="dot"></span>valentinratigniet-byte</a>
-    <div class="nav-links" id="navlinks">
-      <a href="#experience" data-sec="experience">Expérience</a>
-      <a href="#outils" data-sec="outils">Outils</a>
-      <a href="#ia" data-sec="ia">IA</a>
-      <a href="#ecosysteme" data-sec="ecosysteme">Écosystème</a>
-      <a href="#projets" data-sec="projets">Projets</a>
-      <a href="#pratiques" data-sec="pratiques">Pratiques</a>
-      <a href="#contact" data-sec="contact">Contact</a>
-    </div>
+<header>
+  <div class="page">
+    <a class="marque" href="#haut">Valentin Ratigniet</a>
+    <nav aria-label="Sections">
+      <a href="#metiers">Métiers</a>
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#methode">Méthode</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
-</nav>
+</header>
 
-<div id="top" class="hero">
-  <div class="hero-canvas-wrap"><canvas id="netcanvas"></canvas></div>
-  <div class="kicker"><span class="lit"></span>Analyste / Ingénieur Données</div>
-  <h1 class="name">Valentin Ratigniet</h1>
-  <p class="hero-lede">
-    Profil hybride — culture financière (Master Économie Appliquée + alternance Business
-    Analyst) et ingénierie de données. 30 projets qui ne sont pas une collection isolée :
-    un écosystème connecté où chaque brique réutilise la précédente.
-  </p>
-  <div class="hero-actions">
-    <a class="btn btn-primary" href="CV_Valentin_Ratigniet.pdf" download>Télécharger mon CV (PDF)</a>
-    <a class="btn btn-ghost" href="mailto:valentinratigniet@gmail.com">Me contacter</a>
-    <a class="btn btn-ghost" href="https://www.linkedin.com/in/valentin-ratigniet-915272360">LinkedIn ↗</a>
-    <a class="btn btn-ghost" href="https://github.com/valentinratigniet-byte">GitHub ↗</a>
-  </div>
-  <div class="hero-stats">
-    <div class="hstat"><div class="n" data-count="30">30</div><div class="l">projets bout en bout</div></div>
-    <div class="hstat"><div class="n" data-count="29" data-suffix="/30">29/30</div><div class="l">avec CI vérifiée</div></div>
-    <div class="hstat"><div class="n" data-count="4">4</div><div class="l">domaines couverts</div></div>
-    <div class="hstat"><div class="n" data-count="1" data-suffix=" an">1 an</div><div class="l">d'alternance Business Analyst</div></div>
-  </div>
-</div>
+<main id="haut">
+<div class="page">
 
-<section id="experience">
-  <div class="eyebrow reveal">Parcours</div>
-  <h2 class="reveal">Expérience</h2>
-  <table class="practices reveal">
-    <tr><td class="p-name">Business Analyst opérationnel (alternance)<br><span class="mono" style="font-weight:400">Groupe Delcroix · août 2025 → sept. 2026</span></td><td class="p-desc">Refonte du reporting autour d'un modèle sémantique Power BI partagé ; étapes Power Query converties en SQL natif sur des sources hétérogènes (AS/400, TMS, OPM) ; tableaux de bord de pilotage opérationnel (TRS véhicules, plannings, écarts comptables, projections d'heures) ; étude de cadrage d'un entrepôt de données centralisé, de la méthode ABC et des accès par profil. Sujets prolongés dans le portfolio, sur des données entièrement fictives : <a href="https://github.com/valentinratigniet-byte/projet-21-entrepot-transport" target="_blank" rel="noopener">projet 21</a> (entrepôt de pilotage sous Power BI) et <a href="https://github.com/valentinratigniet-byte/projet-17-rentabilite-produit-client" target="_blank" rel="noopener">projet 17</a> (rentabilité en méthode ABC).</td></tr>
-    <tr><td class="p-name">Master 2 Économie appliquée<br><span class="mono" style="font-weight:400">Université de Lille · 2024 → 2026</span></td><td class="p-desc">Conseil économique aux entreprises : économétrie, analyse financière, diagnostic, modélisation (R, Stata).</td></tr>
-  </table>
-</section>
-
-<section id="outils">
-  <div class="eyebrow reveal">Boîte à outils</div>
-  <h2 class="reveal">Outils et langages</h2>
-  <p class="section-lede reveal">Uniquement ce que j'ai réellement utilisé, dans un des projets publiés ci-dessous, en alternance ou en master.</p>
-  <table class="practices reveal">
-    <tr><td class="p-name">Langages</td><td class="p-desc"><div class="pcard-tech"><span>SQL (PostgreSQL, T-SQL, PL/SQL)</span><span>Python (pandas, PySpark)</span><span>R</span><span>DAX</span><span>VBA</span><span>Stata</span></div></td></tr>
-    <tr><td class="p-name">Bases et entrepôts</td><td class="p-desc"><div class="pcard-tech"><span>PostgreSQL</span><span>SQL Server</span><span>Oracle</span><span>BigQuery</span><span>Snowflake</span><span>Databricks</span><span>DuckDB</span><span>MongoDB</span></div></td></tr>
-    <tr><td class="p-name">Pipelines et orchestration</td><td class="p-desc"><div class="pcard-tech"><span>dbt</span><span>SSIS</span><span>Airflow</span><span>Prefect</span><span>n8n</span><span>ETL / ELT incrémental</span><span>CDC</span></div></td></tr>
-    <tr><td class="p-name">BI et restitution</td><td class="p-desc"><div class="pcard-tech"><span>Power BI (étoile, RLS, PBIP)</span><span>Power Query</span><span>Excel avancé</span><span>Metabase</span><span>Streamlit</span><span>R Markdown / Shiny</span></div></td></tr>
-    <tr><td class="p-name">IA appliquée</td><td class="p-desc"><div class="pcard-tech"><span>Google ADK</span><span>Gemini</span><span>RAG</span><span>Text-to-SQL</span><span>évaluation des LLM</span></div></td></tr>
-    <tr><td class="p-name">Outillage</td><td class="p-desc"><div class="pcard-tech"><span>Git</span><span>GitHub Actions</span><span>Docker</span><span>Azure Pipelines</span><span>Linux (VPS)</span></div></td></tr>
-  </table>
-</section>
-
-<section id="ia">
-  <div class="eyebrow reveal">Méthode</div>
-  <h2 class="reveal">Comment je travaille avec l'IA</h2>
-  <p class="section-lede reveal">
-    Ce portfolio a été construit avec un assistant de code IA (Claude Code) — c'est visible dans les commits,
-    et je préfère le dire clairement. J'utilise l'IA comme un assistant qui accroît ma productivité, mon
-    raisonnement et ma vitesse d'apprentissage. Le code produit avec elle est relu, corrigé, vérifié et, autant
-    que possible, refait par moi, pour toujours comprendre ce qui est fait et produit.
-  </p>
-  <table class="practices reveal">
-    <tr><td class="p-name">Cadrage métier</td><td class="p-desc">Le problème, les KPI, les règles de gestion, le périmètre. Exemple : pour le projet 20, construit pour une candidature, j'ai choisi le pilotage de projets d'ingénierie plutôt que de réutiliser l'e-commerce, pour coller au « Management de Projet » de l'offre.</td></tr>
-    <tr><td class="p-name">SQL et Power BI / DAX</td><td class="p-desc">Je les relis, les corrige et les maîtrise : modélisation, mesures, rapports.</td></tr>
-    <tr><td class="p-name">Exécution et vérification</td><td class="p-desc">Je lance les pipelines et je recoupe les chiffres avant de publier (projet 20 : agrégats Databricks comparés au calcul local, au chiffre près).</td></tr>
-    <tr><td class="p-name">Ce que ça m'a appris</td><td class="p-desc">Relire, c'est comprendre : je réponds de chaque transformation. Vérifier avant de croire : l'IA peut se tromper avec assurance, tout chiffre est recoupé par un calcul indépendant. Bien spécifier et guider : le résultat dépend de la clarté du besoin, ce qui m'a entraîné à cadrer comme un Business Analyst.</td></tr>
-  </table>
-  <p class="section-lede reveal" style="margin-top:24px">Je peux expliquer et défendre en entretien chaque choix et chaque chiffre de ces projets.</p>
-</section>
-
-<section id="ecosysteme">
-  <div class="eyebrow reveal">Comment ça s'articule</div>
-  <h2 class="reveal">Un socle, pas 30 projets isolés</h2>
-  <p class="section-lede reveal">
-    Chaque flèche ci-dessous est une vraie dépendance technique, pas un simple ordre de
-    lecture. La base du Projet 07 irrigue six autres projets du portfolio.
-  </p>
-  <div class="eco reveal">
-    <div class="eco-root">07 · Base PostgreSQL — OLTP e-commerce, 3NF</div>
-    <div class="eco-rail-wrap">
-      <div class="eco-row">
-        <div class="eco-node"><b>08 · SQL analytique</b><span>fenêtres, cohortes, RFM</span></div>
-        <div class="eco-node"><b>09 · Dashboard Power BI</b><span>étoile, DAX, RLS</span></div>
-        <div class="eco-node"><b>10 · Pipeline ELT</b><span>dbt + Prefect</span></div>
-        <div class="eco-node"><b>11 · Gouvernance</b><span>dictionnaire + lignage</span></div>
-        <div class="eco-node"><b>13 · Entrepôt BigQuery</b><span>même étoile, cloud</span></div>
-        <div class="eco-node"><b>14 · Filiation</b><span>traçabilité interactive</span></div>
-      </div>
-    </div>
-  </div>
-  <p class="eco-caption reveal">
-    Le même schéma dimensionnel tourne deux fois : une fois en local (Power BI ↔ PostgreSQL,
-    Projet 09) et une fois dans le cloud (Power BI ↔ BigQuery, Projet 13) — la modélisation
-    ne dépend pas de l'infrastructure qui la porte.
-  </p>
-</section>
-
-<section class="alt" id="projets">
-  <div class="inner">
-    <div class="eyebrow reveal">Le portfolio</div>
-    <h2 class="reveal">30 projets, classés par compétence dominante</h2>
-    <p class="section-lede reveal">
-      Chaque carte : le problème posé, la méthode, un résultat chiffré — jamais une
-      affirmation sans preuve. <span class="featured-pill" style="vertical-align:1px;">★ vedette</span>
-    </p>
-    <div class="filters reveal" id="filters"></div>
-    <div class="grid" id="grid"></div>
-  </div>
-</section>
-
-<section id="pratiques">
-  <div class="eyebrow reveal">Discipline</div>
-  <h2 class="reveal">Bonnes pratiques appliquées sur tout le portfolio</h2>
-  <table class="practices reveal">
-    <tr><td class="p-name">Un repo = un projet</td><td class="p-desc">25 dépôts indépendants, chacun avec un README structuré (problème → méthode → résultats chiffrés → reproduction).</td></tr>
-    <tr><td class="p-name">Tests vérifiés par CI</td><td class="p-desc">dbt tests, tests qualité Python, asserts de réconciliation comptable, RLS testée avec les vrais rôles — 23 des 25 dépôts ont une CI GitHub Actions qui rejoue le pipeline à chaque push.</td></tr>
-    <tr><td class="p-name">Documentation vivante</td><td class="p-desc">Descriptions in-situ dans les modèles Power BI, dictionnaires de données générés — pas de doc qui se périme dans un coin.</td></tr>
-    <tr><td class="p-name">Secrets jamais commités</td><td class="p-desc"><code class="mono">.gitignore</code> systématique, clés de service hors repo, secrets lus depuis l'environnement.</td></tr>
-    <tr><td class="p-name">Moindre privilège</td><td class="p-desc">Comptes de service à droits scopés — IAM BigQuery : <code class="mono">dataEditor</code> + <code class="mono">jobUser</code>, jamais <code class="mono">Owner</code>.</td></tr>
-    <tr><td class="p-name">Reproductibilité</td><td class="p-desc">Scripts rejouables, environnements Docker/venv versionnés.</td></tr>
-  </table>
-</section>
-
-<footer id="contact">
-  <div class="footer-inner">
-    <span class="mono">© 2026 Valentin Ratigniet · Petrol &amp; Ambre</span>
-    <div class="footer-links">
-      <a href="CV_Valentin_Ratigniet.pdf" download>CV (PDF)</a>
-      <a href="mailto:valentinratigniet@gmail.com">Email</a>
+  <section class="ouverture" aria-labelledby="nom">
+    <!-- Photo : déposer photo.jpg dans le dossier puis ajouter ici <img src="photo.jpg" alt="Valentin Ratigniet" width="..." height="..."> -->
+    <h1 id="nom">Valentin Ratigniet</h1>
+    <p class="titre">Contrôle de gestion et data : je construis les outils de pilotage dont je me sers.</p>
+    <p class="lede">Diplômé d'un Master 2 en économie appliquée et fort de 15 mois d'alternance comme Business Analyst
+      dans le transport, je cherche un premier poste en contrôle de gestion, data analyse ou business analyse.
+      Chacun de mes 30 projets publiés part d'une question métier et se termine par un résultat vérifié.</p>
+    <ul class="faits">
+      <li><strong>Master 2</strong> Économie appliquée, mention Bien</li>
+      <li><strong>15 mois</strong> d'alternance, Groupe Delcroix</li>
+      <li><strong>30 projets</strong> publiés, 29 testés en intégration continue</li>
+      <li><strong>Métropole lilloise</strong> ou télétravail</li>
+    </ul>
+    <div class="actions">
+      <a class="bouton" href="CV_Valentin_Ratigniet.pdf" download>Télécharger mon CV (PDF)</a>
+      <a href="mailto:valentinratigniet@gmail.com">valentinratigniet@gmail.com</a>
       <a href="https://www.linkedin.com/in/valentin-ratigniet-915272360">LinkedIn</a>
       <a href="https://github.com/valentinratigniet-byte">GitHub</a>
+    </div>
+  </section>
+
+  <section class="bloc" id="metiers" aria-labelledby="h-metiers">
+    <h2 id="h-metiers">Par métier<small>Les projets qui comptent le plus pour chaque poste, avec leur chiffre clé.</small></h2>
+    <div>
+      <div role="tablist" aria-label="Métiers" hidden>
+      <button role="tab" id="tab-controle-gestion" aria-controls="controle-gestion" aria-selected="true">Contrôle de gestion</button>
+      <button role="tab" id="tab-data-analyst" aria-controls="data-analyst" aria-selected="false" tabindex="-1">Data Analyst</button>
+      <button role="tab" id="tab-business-analyst" aria-controls="business-analyst" aria-selected="false" tabindex="-1">Business Analyst</button>
+      <button role="tab" id="tab-data-engineer" aria-controls="data-engineer" aria-selected="false" tabindex="-1">Data Engineer</button>
+      </div>
+    <section class="panneau" id="controle-gestion" role="tabpanel" aria-labelledby="tab-controle-gestion" tabindex="-1">
+      <h3>Contrôle de gestion</h3>
+      <p class="intro">Clôture, écarts budget / réel, rentabilité, décision d&#x27;investissement : les sujets du contrôle de gestion, traités avec des outils que je construis et que je peux expliquer ligne par ligne. En alternance, je suivais les écarts comptables et les projections d&#x27;heures d&#x27;une entreprise de transport.</p>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">8 sur 8</span> <span class="leg">anomalies injectées détectées, aucune fausse alerte sur un mois propre</span></p>
+        <div>
+          <h4><span class="num">Projet 32</span> Clôture mensuelle d&#x27;un groupe, automatisée sans perdre le contrôle</h4>
+          <p>Chaque début de mois, le contrôleur de gestion d&#x27;un groupe de trois sociétés passe quatre jours à collecter les écritures, les vérifier, pointer l&#x27;intragroupe et consolider, sans trace de ce qui a été contrôlé.</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-32-cloture-mensuelle">Code et documentation<span class="vh"> du projet 32</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">−1,9 %</span> <span class="leg">d&#x27;écart budget / réel expliqué par le prix, le volume et le mix</span></p>
+        <div>
+          <h4><span class="num">Projet 15</span> Reporting de gestion — écarts Budget/Réel</h4>
+          <p>« CA réel 70,3 M€, Budget 71,6 M€ » ne dit rien — vendu moins, moins cher, ou pas les bonnes catégories ?</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-15-reporting-ecarts-cg">Code et documentation<span class="vh"> du projet 15</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">22,4 %</span> <span class="leg">de taux de rendement interne, décision motivée par l&#x27;analyse de sensibilité</span></p>
+        <div>
+          <h4><span class="num">Projet 16</span> Business case — investissement</h4>
+          <p>Un fournisseur promet de réduire les annulations — combien ça vaut, à partir de quand ?</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-16-business-case-investissement">Code et documentation<span class="vh"> du projet 16</span></a> <a href="https://projet-16-business-case-investissement-data.streamlit.app/">Démo en ligne<span class="vh"> du projet 16</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">9</span> <span class="leg">produits sur 2 000 à marge nette négative, invisibles au prorata du chiffre d&#x27;affaires</span></p>
+        <div>
+          <h4><span class="num">Projet 17</span> Rentabilité produit/client — ABC costing</h4>
+          <p>Un produit rentable en marge brute peut détruire de la valeur une fois les coûts indirects alloués.</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-17-rentabilite-produit-client">Code et documentation<span class="vh"> du projet 17</span></a></p>
+        </div>
+      </article>
+      <p class="voir"><a href="#projets" data-filtre="cg">Voir tous les projets de contrôle de gestion</a></p>
+    </section>
+    <section class="panneau" id="data-analyst" role="tabpanel" aria-labelledby="tab-data-analyst" tabindex="-1">
+      <h3>Data Analyst</h3>
+      <p class="intro">Des questions concrètes posées à des données réelles et publiques, des chiffres recoupés par un second calcul, et des résultats présentés pour quelqu&#x27;un qui doit décider.</p>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">73 271</span> <span class="leg">ventes notariées réelles de la métropole lilloise analysées</span></p>
+        <div>
+          <h4><span class="num">Projet 22</span> Prix des logements de la métropole lilloise</h4>
+          <p>Ce bien est-il au prix du marché, compte tenu de ce qu&#x27;il est et de là où il est ? 73 271 ventes notariées réelles (DVF).</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-22-prix-immobilier-mel">Code et documentation<span class="vh"> du projet 22</span></a> <a href="https://prix-immobilier-mel.streamlit.app/">Démo en ligne<span class="vh"> du projet 22</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">1,99 M</span> <span class="leg">passages aux urgences en 2023 en Hauts-de-France, 24 757 défauts de qualité retrouvés</span></p>
+        <div>
+          <h4><span class="num">Projet 23</span> Activité des urgences en Hauts-de-France (R)</h4>
+          <p>Produire les indicateurs d&#x27;activité des urgences, fiabiliser les données transmises par les établissements et restituer aux décideurs.</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-23-urgences-hdf-r">Code et documentation<span class="vh"> du projet 23</span></a> <a href="https://valentinratigniet-byte.github.io/projet-23-urgences-hdf-r/">Démo en ligne<span class="vh"> du projet 23</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">10 sur 10</span> <span class="leg">chiffres de référence justes dans Qlik, contre 6 dans Data Studio et 5 dans Tableau</span></p>
+        <div>
+          <h4><span class="num">Projet 30</span> Un tableau de bord, trois outils (Tableau, Data Studio, Qlik)</h4>
+          <p>Un observatoire régional des urgences doit choisir l&#x27;outil de son tableau de bord. Comparer des démonstrations ne dit pas quel outil affiche les bons chiffres, à quel coût et avec quel partage.</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-30-trois-outils-bi">Code et documentation<span class="vh"> du projet 30</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">2,1 %</span> <span class="leg">d&#x27;erreur sur la consommation électrique du lendemain, contre 1,4 % pour RTE</span></p>
+        <div>
+          <h4><span class="num">Projet 29</span> Prévoir la consommation électrique du lendemain, face à RTE</h4>
+          <p>RTE publie chaque jour sa prévision de consommation du lendemain. Avec les seules données publiques, peut-on faire aussi bien, et quand la prévision se trompe, est-ce la faute de la météo ou du modèle ?</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-29-prevision-consommation">Code et documentation<span class="vh"> du projet 29</span></a></p>
+        </div>
+      </article>
+      <p class="voir"><a href="#projets" data-filtre="da">Voir tous les projets data analyst</a></p>
+    </section>
+    <section class="panneau" id="business-analyst" role="tabpanel" aria-labelledby="tab-business-analyst" tabindex="-1">
+      <h3>Business Analyst</h3>
+      <p class="intro">Partir du besoin, cartographier le processus actuel et cible, écrire les règles de gestion et les critères d&#x27;acceptation, puis recetter ce qui est livré.</p>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">17 sur 17</span> <span class="leg">cas de recette passés, sur 1,8 million de signalements réels</span></p>
+        <div>
+          <h4><span class="num">Projet 37</span> SignalConso : du besoin à la recette</h4>
+          <p>Un signalement de consommateur transmis à une entreprise sur trois n&#x27;obtient jamais de réponse. Où le parcours fuit-il, et que changer ?</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-37-signalconso">Code et documentation<span class="vh"> du projet 37</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">7</span> <span class="leg">règles de gestion et 8 contrôles écrits au cahier des charges avant toute automatisation</span></p>
+        <div>
+          <h4><span class="num">Projet 32</span> Clôture mensuelle d&#x27;un groupe, automatisée sans perdre le contrôle</h4>
+          <p>Chaque début de mois, le contrôleur de gestion d&#x27;un groupe de trois sociétés passe quatre jours à collecter les écritures, les vérifier, pointer l&#x27;intragroupe et consolider, sans trace de ce qui a été contrôlé.</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-32-cloture-mensuelle">Code et documentation<span class="vh"> du projet 32</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">0 écart</span> <span class="leg">sur 2 213 valeurs comparées entre l&#x27;ancien et le nouveau Power BI</span></p>
+        <div>
+          <h4><span class="num">Projet 21</span> Intégrer Power BI dans un transporteur</h4>
+          <p>Un Power BI qui interroge 6 systèmes de production en direct : lent, fragile, des chiffres qui divergent d&#x27;un rapport à l&#x27;autre.</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-21-entrepot-transport">Code et documentation<span class="vh"> du projet 21</span></a></p>
+        </div>
+      </article>
+      <p class="voir"><a href="#projets" data-filtre="ba">Voir tous les projets business analyst</a></p>
+    </section>
+    <section class="panneau" id="data-engineer" role="tabpanel" aria-labelledby="tab-data-engineer" tabindex="-1">
+      <h3>Data Engineer</h3>
+      <p class="intro">Des entrepôts testés, des chargements incrémentaux, des droits au plus juste, et des migrations dont on prouve qu&#x27;elles n&#x27;ont rien perdu.</p>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">506 sur 506</span> <span class="leg">valeurs identiques entre Oracle et SQL Server après migration</span></p>
+        <div>
+          <h4><span class="num">Projet 26</span> Migration Oracle → SQL Server (SSIS, Excel VBA)</h4>
+          <p>Une PME agroalimentaire migre le reporting de son ERP Oracle vers un entrepôt SQL Server ; son contrôle de gestion travaille dans Excel. Une migration n&#x27;est finie que si les chiffres arrivent intacts.</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-26-migration-oracle-sqlserver">Code et documentation<span class="vh"> du projet 26</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">51 sur 51</span> <span class="leg">tests dbt passés sur une plateforme qui réunit plusieurs domaines métier</span></p>
+        <div>
+          <h4><span class="num">Projet 19</span> Plateforme data d&#x27;entreprise</h4>
+          <p>Aucun projet précédent ne fait cohabiter plusieurs domaines métier hétérogènes dans un entrepôt gouverné.</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-19-plateforme-entreprise">Code et documentation<span class="vh"> du projet 19</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">23</span> <span class="leg">rapports de pilotage servis par un entrepôt DuckDB + dbt incrémental</span></p>
+        <div>
+          <h4><span class="num">Projet 21</span> Intégrer Power BI dans un transporteur</h4>
+          <p>Un Power BI qui interroge 6 systèmes de production en direct : lent, fragile, des chiffres qui divergent d&#x27;un rapport à l&#x27;autre.</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-21-entrepot-transport">Code et documentation<span class="vh"> du projet 21</span></a></p>
+        </div>
+      </article>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">12 sur 12</span> <span class="leg">tests dbt dans BigQuery, compte de service à droits minimaux</span></p>
+        <div>
+          <h4><span class="num">Projet 13</span> Entrepôt central BigQuery</h4>
+          <p>La modélisation du Projet 09 tient-elle hors d&#x27;un environnement local ?</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-13-entrepot-central-bigquery">Code et documentation<span class="vh"> du projet 13</span></a></p>
+        </div>
+      </article>
+      <p class="voir"><a href="#projets" data-filtre="de">Voir tous les projets data engineer</a></p>
+    </section>
+    </div>
+  </section>
+
+  <section class="bloc" id="projets" aria-labelledby="h-projets">
+    <h2 id="h-projets">Tous les projets<small>30 projets numérotés et un projet hors série. Chaque ligne s'ouvre sur la question posée et le résultat obtenu.</small></h2>
+    <div>
+      <div class="filtres" role="group" aria-label="Filtrer par métier" hidden>
+        <button type="button" data-filtre="tout" aria-pressed="true">Tous</button>
+        <button type="button" data-filtre="cg" aria-pressed="false">Contrôle de gestion</button>
+        <button type="button" data-filtre="da" aria-pressed="false">Data Analyst</button>
+        <button type="button" data-filtre="ba" aria-pressed="false">Business Analyst</button>
+        <button type="button" data-filtre="de" aria-pressed="false">Data Engineer</button>
+        <button type="button" data-filtre="ia" aria-pressed="false">IA et prévision</button>
+      </div>
+      <div id="liste">
+    <details class="projet" data-cat="cg ba">
+      <summary><span class="num">Projet 32</span><span class="titre">Clôture mensuelle d&#x27;un groupe, automatisée sans perdre le contrôle</span><span class="tag">Contrôle de gestion</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Chaque début de mois, le contrôleur de gestion d&#x27;un groupe de trois sociétés passe quatre jours à collecter les écritures, les vérifier, pointer l&#x27;intragroupe et consolider, sans trace de ce qui a été contrôlé.</p>
+        <p><strong>Résultat.</strong> BPMN de l&#x27;existant et cahier des charges d&#x27;abord ; puis 8 contrôles sur les FEC (rapprochement bancaire, réciprocité intragroupe…), consolidation Power Query identique au centime à un second calcul, pack PDF et robot Power Automate Desktop. Recette : aucune fausse alerte, 8 anomalies injectées sur 8 détectées ; chaîne en 20 à 30 s au lieu de 4 jours estimés.</p>
+        <p class="outils">Power Automate · Power Query · Excel · Python · BPMN</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-32-cloture-mensuelle">Code et documentation<span class="vh"> du projet 32</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="cg">
+      <summary><span class="num">Projet 15</span><span class="titre">Reporting de gestion — écarts Budget/Réel</span><span class="tag">Contrôle de gestion</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> « CA réel 70,3 M€, Budget 71,6 M€ » ne dit rien — vendu moins, moins cher, ou pas les bonnes catégories ?</p>
+        <p><strong>Résultat.</strong> Écart total −1,9 % expliqué département par département (méthode Prix/Volume/Mix).</p>
+        <p class="outils">Python · PostgreSQL · Excel</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-15-reporting-ecarts-cg">Code et documentation<span class="vh"> du projet 15</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="cg">
+      <summary><span class="num">Projet 16</span><span class="titre">Business case — investissement</span><span class="tag">Contrôle de gestion</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Un fournisseur promet de réduire les annulations — combien ça vaut, à partir de quand ?</p>
+        <p><strong>Résultat.</strong> NPV +36 081 €, IRR 22,4 % — go conditionnel motivé par la sensibilité, pas un chiffre aveugle.</p>
+        <p class="outils">Python · Streamlit</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-16-business-case-investissement">Code et documentation<span class="vh"> du projet 16</span></a> <a href="https://projet-16-business-case-investissement-data.streamlit.app/">Démo en ligne<span class="vh"> du projet 16</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="cg">
+      <summary><span class="num">Projet 17</span><span class="titre">Rentabilité produit/client — ABC costing</span><span class="tag">Contrôle de gestion</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Un produit rentable en marge brute peut détruire de la valeur une fois les coûts indirects alloués.</p>
+        <p><strong>Résultat.</strong> 9 produits sur 2000 à marge nette négative, invisible dans une répartition au prorata du CA.</p>
+        <p class="outils">Python · PostgreSQL</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-17-rentabilite-produit-client">Code et documentation<span class="vh"> du projet 17</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="ba">
+      <summary><span class="num">Projet 37</span><span class="titre">SignalConso : du besoin à la recette</span><span class="tag">Business analysis</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Un signalement de consommateur transmis à une entreprise sur trois n&#x27;obtient jamais de réponse. Où le parcours fuit-il, et que changer ?</p>
+        <p><strong>Résultat.</strong> Le travail complet d&#x27;un business analyst sur 1,8 million de signalements réels : cadrage, recueil du besoin (sources publiques, hypothèses, guide d&#x27;entretien), BPMN actuel et cible, 7 user stories MoSCoW, maquette, tableau de pilotage en ligne. Constat : la fuite est la lecture (279 537 jamais lus), pas la réponse. Recette : 17 cas sur 17.</p>
+        <p class="outils">BPMN · User stories · MoSCoW · HTML/JS · Playwright</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-37-signalconso">Code et documentation<span class="vh"> du projet 37</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de ba">
+      <summary><span class="num">Projet 21</span><span class="titre">Intégrer Power BI dans un transporteur</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Un Power BI qui interroge 6 systèmes de production en direct : lent, fragile, des chiffres qui divergent d&#x27;un rapport à l&#x27;autre.</p>
+        <p><strong>Résultat.</strong> Entrepôt DuckDB + dbt incrémental, parité DAX 2 213 valeurs / 0 écart, 23 rapports de pilotage par sujet.</p>
+        <p class="outils">DuckDB · dbt · Power BI · n8n</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-21-entrepot-transport">Code et documentation<span class="vh"> du projet 21</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 22</span><span class="titre">Prix des logements de la métropole lilloise</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Ce bien est-il au prix du marché, compte tenu de ce qu&#x27;il est et de là où il est ? 73 271 ventes notariées réelles (DVF).</p>
+        <p><strong>Résultat.</strong> À bien égal, l&#x27;emplacement fait varier le prix de −30 % à +37 % ; baisse post-taux testée (−3,9 % / −7,1 %, p &lt; 10⁻¹⁷).</p>
+        <p class="outils">Python · statsmodels · Économétrie</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-22-prix-immobilier-mel">Code et documentation<span class="vh"> du projet 22</span></a> <a href="https://prix-immobilier-mel.streamlit.app/">Démo en ligne<span class="vh"> du projet 22</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 23</span><span class="titre">Activité des urgences en Hauts-de-France (R)</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Produire les indicateurs d&#x27;activité des urgences, fiabiliser les données transmises par les établissements et restituer aux décideurs.</p>
+        <p><strong>Résultat.</strong> 1,99 M de passages en 2023 (−2,5 % vs 2019, Pas-de-Calais +8,1 %) ; taux de recours de 3 320 pour 10 000 habitants ; 64 services réels de la SAE rapprochés de la DREES ; contrôles qualité au format RPU national qui retrouvent exactement les 24 757 défauts injectés ; 18 rapports R Markdown et une application Shiny publiés par la CI.</p>
+        <p class="outils">R · R Markdown · Shiny · testthat</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-23-urgences-hdf-r">Code et documentation<span class="vh"> du projet 23</span></a> <a href="https://valentinratigniet-byte.github.io/projet-23-urgences-hdf-r/">Démo en ligne<span class="vh"> du projet 23</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 30</span><span class="titre">Un tableau de bord, trois outils (Tableau, Data Studio, Qlik)</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Un observatoire régional des urgences doit choisir l&#x27;outil de son tableau de bord. Comparer des démonstrations ne dit pas quel outil affiche les bons chiffres, à quel coût et avec quel partage.</p>
+        <p><strong>Résultat.</strong> Le même tableau de bord construit dans Tableau Public, Data Studio (BigQuery) et Qlik Cloud, contrôlé contre 10 chiffres de référence : Qlik 10/10, Data Studio 6/10, Tableau 5/10 ; classeur Tableau généré par script, app Qlik construite par l&#x27;API ; note de décision d&#x27;une page (Data Studio tant que les données sont ouvertes, Qlik dès qu&#x27;il faut une sécurité par ligne).</p>
+        <p class="outils">Tableau · Data Studio · BigQuery · Qlik Sense · Python</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-30-trois-outils-bi">Code et documentation<span class="vh"> du projet 30</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da ia">
+      <summary><span class="num">Projet 29</span><span class="titre">Prévoir la consommation électrique du lendemain, face à RTE</span><span class="tag">Machine learning</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> RTE publie chaque jour sa prévision de consommation du lendemain. Avec les seules données publiques, peut-on faire aussi bien, et quand la prévision se trompe, est-ce la faute de la météo ou du modèle ?</p>
+        <p><strong>Résultat.</strong> LightGBM réentraîné chaque mois (33 mois de backtest, température prévue la veille corrigée de son biais) : erreur de 2,1 % contre 6,5 % pour la prévision naïve ; RTE reste meilleur en temps réel (1,4 %) ; la météo prévue ne coûte qu&#x27;un dixième de point. API FastAPI en production sur un VPS, reporting mensuel des écarts prévu / réalisé en PDF.</p>
+        <p class="outils">Python · LightGBM · MLflow · FastAPI · Docker</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-29-prevision-consommation">Code et documentation<span class="vh"> du projet 29</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 27</span><span class="titre">Qualité de l&#x27;air à Lille, à météo égale</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Une concentration de NO₂ qui baisse peut traduire une politique efficace… ou une année pluvieuse. Juger la ZFE sur la série brute mène à de fausses conclusions.</p>
+        <p><strong>Résultat.</strong> 2 146 jours de mesures horaires réelles normalisées de la météo (rmweather, R² 77-85 %) : NO₂ −3,3 %/an à météo égale le long du trafic ; une « hausse » des particules de +15 % en 2025 qui n&#x27;était que la météo (−2 % à météo égale) ; aucun effet net mesurable de la ZFE à ce stade ; note d&#x27;analyse de 3 pages.</p>
+        <p class="outils">Python · DuckDB · dbt · R · rmweather</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-27-qualite-air-mel">Code et documentation<span class="vh"> du projet 27</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 26</span><span class="titre">Migration Oracle → SQL Server (SSIS, Excel VBA)</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Une PME agroalimentaire migre le reporting de son ERP Oracle vers un entrepôt SQL Server ; son contrôle de gestion travaille dans Excel. Une migration n&#x27;est finie que si les chiffres arrivent intacts.</p>
+        <p><strong>Résultat.</strong> 506/506 valeurs identiques entre Oracle et SQL Server ; la recette a démasqué une perte silencieuse de 17 % des commandes par la source ODBC de SSIS ; paquet SSIS incrémental (45 s complet, 3,5 s par jour), dimension client SCD2, classeur VBA actualisable avec export PDF.</p>
+        <p class="outils">Oracle · PL/SQL · SQL Server · T-SQL · SSIS · VBA</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-26-migration-oracle-sqlserver">Code et documentation<span class="vh"> du projet 26</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 19</span><span class="titre">Plateforme data d&#x27;entreprise</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Aucun projet précédent ne fait cohabiter plusieurs domaines métier hétérogènes dans un entrepôt gouverné.</p>
+        <p><strong>Résultat.</strong> 51/51 tests dbt, réconciliation Factur-X 91 % structuré vs 44 % non structuré.</p>
+        <p class="outils">dbt · PostgreSQL · SQL Server · MySQL · Airflow</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-19-plateforme-entreprise">Code et documentation<span class="vh"> du projet 19</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 13</span><span class="titre">Entrepôt central BigQuery</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> La modélisation du Projet 09 tient-elle hors d&#x27;un environnement local ?</p>
+        <p><strong>Résultat.</strong> 12/12 tests dbt PASS, IAM à privilège minimal, même étoile dans le cloud.</p>
+        <p class="outils">BigQuery · dbt · Power BI</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-13-entrepot-central-bigquery">Code et documentation<span class="vh"> du projet 13</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 18</span><span class="titre">Monitoring Eco2mix — infra live</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Aucun projet précédent ne prouve savoir exploiter une infra en prod sur un flux temps réel.</p>
+        <p><strong>Résultat.</strong> Pipeline qui tourne tout seul depuis le déploiement, RLS testée 6/6 cas réels.</p>
+        <p class="outils">Python · Supabase · n8n · dbt</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-18-monitoring-energie-rte">Code et documentation<span class="vh"> du projet 18</span></a> <a href="https://valentinratigniet-byte.github.io/projet-18-monitoring-energie-rte/">Démo en ligne<span class="vh"> du projet 18</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="ia">
+      <summary><span class="num">Projet 25</span><span class="titre">Agent IA sur BigQuery (Google ADK + Gemini)</span><span class="tag">IA / LLM</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Un agent qui « parle à la base » est facile à montrer et difficile à croire : un SQL qui s&#x27;exécute n&#x27;est pas un chiffre juste.</p>
+        <p><strong>Résultat.</strong> 9/10 puis 10/10 face à des valeurs de référence calculées en SQL : l&#x27;erreur (4 854 clients au lieu de 4 889) venait d&#x27;une règle métier mal bornée, corrigée et documentée. Lecture seule bloquée côté outil, 1 Go max par requête, couche sémantique LookML vérifiée contre les mêmes références.</p>
+        <p class="outils">Google ADK · Gemini · BigQuery · LookML · Python</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-25-agent-ia-bigquery">Code et documentation<span class="vh"> du projet 25</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="ia">
+      <summary><span class="num">Projet 05</span><span class="titre">Assistant d&#x27;analyse financière (RAG/LLM)</span><span class="tag">IA / LLM</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Un LLM seul hallucine des chiffres financiers plausibles mais faux.</p>
+        <p><strong>Résultat.</strong> Rappel de récupération 100 % (7/7), citations obligatoires, refus explicite mesuré.</p>
+        <p class="outils">Python · Claude API · Streamlit</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-05-assistant-analyse-financiere-rag">Code et documentation<span class="vh"> du projet 05</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 01</span><span class="titre">Analyse des ventes e-commerce (Olist)</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Une baisse de CA constatée — qualité de service dégradée, ou autre chose ?</p>
+        <p><strong>Résultat.</strong> 97 % des clients ne commandent qu&#x27;une fois — le vrai problème est la rétention, pas la qualité.</p>
+        <p class="outils">SQL · Power BI</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-01-analyse-ventes-ecommerce">Code et documentation<span class="vh"> du projet 01</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 02</span><span class="titre">Nettoyage &amp; qualité de données (NYC 311)</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> 50k incidents municipaux : villes mal saisies, catégories manquantes, dates aberrantes.</p>
+        <p><strong>Résultat.</strong> 8/8 tests PASS — villes non standardisées 46 280 → 0.</p>
+        <p class="outils">Python · Pandas</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-02-pipeline-nettoyage-qualite">Code et documentation<span class="vh"> du projet 02</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 03</span><span class="titre">Suivi de prix de jeux vidéo + web app</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Repérer les meilleures affaires jeux vidéo sans dataset propre existant.</p>
+        <p><strong>Résultat.</strong> App déployée sur Render, rafraîchissement quotidien automatisé.</p>
+        <p class="outils">Python · Flask</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-03-scraper-prix-jeux-dashboard">Code et documentation<span class="vh"> du projet 03</span></a> <a href="https://projet-03-scraper-prix-jeux-dashboard.onrender.com">Démo en ligne<span class="vh"> du projet 03</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 06</span><span class="titre">Automatisation de reporting Excel</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Un rapport Excel mensuel refait à la main à chaque fois.</p>
+        <p><strong>Résultat.</strong> ~38 h/an gagnées, documenté et chiffré.</p>
+        <p class="outils">Python · Streamlit</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-06-automatisation-reporting-excel">Code et documentation<span class="vh"> du projet 06</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 08</span><span class="titre">Bibliothèque SQL analytique</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Démontrer une maîtrise SQL au-delà du SELECT simple.</p>
+        <p><strong>Résultat.</strong> 16 requêtes : fenêtres, cohortes, RFM, CTE récursive, commentées.</p>
+        <p class="outils">PostgreSQL</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-08-sql-analytique">Code et documentation<span class="vh"> du projet 08</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 09</span><span class="titre">Dashboard exécutif Power BI</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Donner une vue fiable et unique de la performance commerciale.</p>
+        <p><strong>Résultat.</strong> 17 mesures DAX (YoY/YTD/MoM), RLS, documentation in-situ.</p>
+        <p class="outils">Power BI · DAX</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-09-dashboard-powerbi">Code et documentation<span class="vh"> du projet 09</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 07</span><span class="titre">Base de données e-commerce</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Construire un socle opérationnel réutilisable par tous les autres projets.</p>
+        <p><strong>Résultat.</strong> Requêtes ~26× plus rapides, base réutilisée par 6 autres projets.</p>
+        <p class="outils">PostgreSQL · Docker</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-07-base-ecommerce">Code et documentation<span class="vh"> du projet 07</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 04</span><span class="titre">Entrepôt de données multi-sources</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Croiser 3 sources hétérogènes sans infra cloud.</p>
+        <p><strong>Résultat.</strong> 10 modèles dbt, 11 tests PASS, DuckDB local.</p>
+        <p class="outils">DuckDB · dbt</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-04-entrepot-donnees-etl">Code et documentation<span class="vh"> du projet 04</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 10</span><span class="titre">Pipeline ELT automatisé</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Automatiser la chaîne source → entrepôt sans tout recharger à chaque fois.</p>
+        <p><strong>Résultat.</strong> 28 tests dbt PASS, +928 lignes incrémentales, 0 doublon au 2ᵉ passage.</p>
+        <p class="outils">dbt · Prefect</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-10-pipeline-elt">Code et documentation<span class="vh"> du projet 10</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 11</span><span class="titre">Gouvernance &amp; qualité des données</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Sans gouvernance, personne ne sait ce que signifie une colonne.</p>
+        <p><strong>Résultat.</strong> 28 tests qualité PASS, ownership et SLA documentés par table.</p>
+        <p class="outils">dbt</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-11-gouvernance">Code et documentation<span class="vh"> du projet 11</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 12</span><span class="titre">Dédoublonnage &amp; golden record</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Deux sources clients avec doublons, fautes de frappe, aucun identifiant fiable.</p>
+        <p><strong>Résultat.</strong> 1280 → 813 golden records, précision 97,2 % / rappel 95,9 %.</p>
+        <p class="outils">Python · rapidfuzz</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-12-nettoyage-standardisation-dedoublonnage">Code et documentation<span class="vh"> du projet 12</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 14</span><span class="titre">Filiation — traçabilité interactive</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Le lignage dbt est exact mais lu par des data engineers, pas par « d&#x27;où vient ce chiffre ? »</p>
+        <p><strong>Résultat.</strong> 137 nœuds réels venant de 7 systèmes, tests dbt affichés avec leur statut, lecture seule.</p>
+        <p class="outils">dbt · JavaScript</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-14-filiation">Code et documentation<span class="vh"> du projet 14</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de">
+      <summary><span class="num">Projet 20</span><span class="titre">Pilotage de projets — Databricks</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Une offre Data Engineer Azure Databricks/PySpark : prouver chaque compétence demandée par une réalisation.</p>
+        <p><strong>Résultat.</strong> Pipeline PySpark sur Databricks, 10 contrôles qualité, mapping offre → réalisations.</p>
+        <p class="outils">PySpark · Databricks · Power BI · Azure DevOps</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-20-pilotage-projets-databricks">Code et documentation<span class="vh"> du projet 20</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="de cg">
+      <summary><span class="num">Hors série</span><span class="titre">Data platform — contrôle de gestion</span><span class="tag">Data Engineer</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Simuler de bout en bout la data platform et le DataOps d&#x27;une entreprise multi-millions d&#x27;euros.</p>
+        <p><strong>Résultat.</strong> 10 sprints menés à terme : entrepôt PostgreSQL, dbt, n8n, tableaux de bord, déployé sur GCP.</p>
+        <p class="outils">dbt · PostgreSQL · n8n · GCP</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/data-platform-controle-gestion">Code et documentation<span class="vh"> du projet hors série</span></a></p>
+      </div>
+    </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloc" id="parcours" aria-labelledby="h-parcours">
+    <h2 id="h-parcours">Parcours</h2>
+    <table>
+      <tr><th scope="row">Business Analyst (alternance)<span class="date">Groupe Delcroix, transport et logistique · août 2025 à octobre 2026</span></th>
+        <td><p>Refonte du reporting autour d'un modèle sémantique Power BI partagé ; étapes Power Query converties en SQL natif
+          sur des sources hétérogènes (AS/400, TMS, OPM) ; tableaux de bord de pilotage (TRS des véhicules, plannings,
+          écarts comptables, projections d'heures) ; cadrage d'un entrepôt de données, de la méthode ABC et des accès par profil.</p>
+          <p>Sujets prolongés sur des données entièrement fictives dans le <a href="https://github.com/valentinratigniet-byte/projet-21-entrepot-transport">projet 21</a>
+          (entrepôt de pilotage sous Power BI) et le <a href="https://github.com/valentinratigniet-byte/projet-17-rentabilite-produit-client">projet 17</a> (rentabilité en méthode ABC).</p></td></tr>
+      <tr><th scope="row">Master 2 Économie appliquée, mention Bien<span class="date">Université de Lille · 2024 à 2026</span></th>
+        <td><p>Conseil économique aux entreprises : économétrie, analyse financière, diagnostic, modélisation (R, Stata).</p></td></tr>
+      <tr><th scope="row">Outils</th>
+        <td><p><strong>Langages :</strong> SQL (PostgreSQL, T-SQL, PL/SQL), Python (pandas, PySpark), R, DAX, VBA, Stata.</p>
+          <p><strong>Bases et entrepôts :</strong> PostgreSQL, SQL Server, Oracle, BigQuery, Snowflake, Databricks, DuckDB, MongoDB.</p>
+          <p><strong>Chargement et orchestration :</strong> dbt, SSIS, Airflow, Prefect, n8n, chargements incrémentaux.</p>
+          <p><strong>Restitution :</strong> Power BI (modèle en étoile, sécurité par ligne), Power Query, Excel avancé, Tableau, Qlik, Data Studio, Metabase, Streamlit, R Markdown et Shiny.</p>
+          <p><strong>Processus :</strong> BPMN 2.0, user stories, MoSCoW, cahier des charges, recette ; Power Automate Desktop.</p>
+          <p><strong>Outillage :</strong> Git, GitHub Actions, Docker, Azure Pipelines, Linux (serveur privé).</p>
+          <p>Uniquement ce que j'ai réellement utilisé, dans un projet publié, en alternance ou en master.</p></td></tr>
+    </table>
+  </section>
+
+  <section class="bloc methode" id="methode" aria-labelledby="h-methode">
+    <h2 id="h-methode">Méthode</h2>
+    <div>
+      <table>
+        <tr><th scope="row">Un chiffre n'est publié que recoupé</th>
+          <td><p>Chaque résultat important est refait par un calcul indépendant : la consolidation Power Query contre un recalcul Python
+            au centime, la migration Oracle contre SQL Server valeur par valeur, l'agent IA contre des réponses calculées en SQL.</p></td></tr>
+        <tr><th scope="row">Le besoin avant l'outil</th>
+          <td><p>Processus actuel, règles de gestion et critères de recette sont écrits avant d'automatiser ; la recette vérifie ensuite
+            que la promesse est tenue, et les limites sont dites dans chaque README.</p></td></tr>
+        <tr><th scope="row">Un socle commun</th>
+          <td><p>Les projets se réutilisent : la base du projet 07 alimente l'analyse SQL, le tableau de bord Power BI, le pipeline dbt,
+            la gouvernance, l'entrepôt BigQuery et l'outil de traçabilité. Le même modèle en étoile tourne en local et dans le cloud.</p></td></tr>
+        <tr><th scope="row">Des pratiques d'équipe</th>
+          <td><p>Un dépôt par projet, documenté ; 29 dépôts sur 30 rejouent leurs tests à chaque modification (GitHub Actions) ;
+            aucun secret dans le code ; comptes de service à droits minimaux ; environnements reproductibles (Docker, venv).</p></td></tr>
+        <tr><th scope="row">L'IA, dite clairement</th>
+          <td><p>Ce portfolio a été construit avec un assistant de code (Claude Code), et c'est visible dans les commits. Je m'en sers
+            pour aller plus vite et apprendre plus vite ; je relis, corrige et vérifie ce qu'il produit, et je peux expliquer
+            et défendre en entretien chaque choix et chaque chiffre de ces projets.</p></td></tr>
+      </table>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer id="contact">
+  <div class="page">
+    <h2>Contact</h2>
+    <div>
+      <ul>
+        <li><a href="mailto:valentinratigniet@gmail.com">valentinratigniet@gmail.com</a></li>
+        <li><a href="CV_Valentin_Ratigniet.pdf" download>CV (PDF)</a></li>
+        <li><a href="https://www.linkedin.com/in/valentin-ratigniet-915272360">LinkedIn</a></li>
+        <li><a href="https://github.com/valentinratigniet-byte">GitHub</a></li>
+      </ul>
+      <p class="legal">© 2026 Valentin Ratigniet · Aucun cookie, aucune mesure d'audience · <a href="mentions-legales.html">Mentions légales</a></p>
     </div>
   </div>
 </footer>
 
-<a href="#top" id="totop" aria-label="Remonter en haut">↑</a>
-
 <script>
-const PROJECTS = [
-  {n:'37', cat:'ba', title:'SignalConso : du besoin à la recette', tag:'Business analysis', featured:true,
-   problem:"Un signalement de consommateur transmis à une entreprise sur trois n'obtient jamais de réponse. Où le parcours fuit-il, et que changer ?",
-   result:"Le travail complet d'un business analyst sur 1,8 million de signalements réels : cadrage, recueil du besoin (sources publiques, hypothèses, guide d'entretien), BPMN actuel et cible, 7 user stories MoSCoW, maquette, tableau de pilotage en ligne. Constat : la fuite est la lecture (279 537 jamais lus), pas la réponse. Recette : 17 cas sur 17.",
-   tech:['BPMN','User stories','MoSCoW','HTML/JS','Playwright'], repo:'projet-37-signalconso'},
-  {n:'32', cat:'ba', title:"Clôture mensuelle d'un groupe, automatisée sans perdre le contrôle", tag:'Contrôle de gestion', featured:true,
-   problem:"Chaque début de mois, le contrôleur de gestion d'un groupe de trois sociétés passe quatre jours à collecter les écritures, les vérifier, pointer l'intragroupe et consolider, sans trace de ce qui a été contrôlé.",
-   result:"BPMN de l'existant et cahier des charges d'abord ; puis 8 contrôles sur les FEC (rapprochement bancaire, réciprocité intragroupe…), consolidation Power Query identique au centime à un second calcul, pack PDF et robot Power Automate Desktop. Recette : aucune fausse alerte, 8 anomalies injectées sur 8 détectées ; chaîne en 20 à 30 s au lieu de 4 jours estimés.",
-   tech:['Power Automate','Power Query','Excel','Python','BPMN'], repo:'projet-32-cloture-mensuelle'},
-  {n:'29', cat:'ai', title:'Prévoir la consommation électrique du lendemain, face à RTE', tag:'Machine learning', featured:true,
-   problem:"RTE publie chaque jour sa prévision de consommation du lendemain. Avec les seules données publiques, peut-on faire aussi bien, et quand la prévision se trompe, est-ce la faute de la météo ou du modèle ?",
-   result:"LightGBM réentraîné chaque mois (33 mois de backtest, température prévue la veille corrigée de son biais) : erreur de 2,1 % contre 6,5 % pour la prévision naïve ; RTE reste meilleur en temps réel (1,4 %) ; la météo prévue ne coûte qu'un dixième de point. API FastAPI en production sur un VPS, reporting mensuel des écarts prévu / réalisé en PDF.",
-   tech:['Python','LightGBM','MLflow','FastAPI','Docker'], repo:'projet-29-prevision-consommation'},
-  {n:'30', cat:'analyst', title:'Un tableau de bord, trois outils (Tableau, Data Studio, Qlik)', tag:'Data Analyst', featured:true,
-   problem:"Un observatoire régional des urgences doit choisir l'outil de son tableau de bord. Comparer des démonstrations ne dit pas quel outil affiche les bons chiffres, à quel coût et avec quel partage.",
-   result:"Le même tableau de bord construit dans Tableau Public, Data Studio (BigQuery) et Qlik Cloud, contrôlé contre 10 chiffres de référence : Qlik 10/10, Data Studio 6/10, Tableau 5/10 ; classeur Tableau généré par script, app Qlik construite par l'API ; note de décision d'une page (Data Studio tant que les données sont ouvertes, Qlik dès qu'il faut une sécurité par ligne).",
-   tech:['Tableau','Data Studio','BigQuery','Qlik Sense','Python'], repo:'projet-30-trois-outils-bi'},
-  {n:'27', cat:'analyst', title:"Qualité de l'air à Lille, à météo égale", tag:'Data Analyst', featured:true,
-   problem:"Une concentration de NO₂ qui baisse peut traduire une politique efficace… ou une année pluvieuse. Juger la ZFE sur la série brute mène à de fausses conclusions.",
-   result:"2 146 jours de mesures horaires réelles normalisées de la météo (rmweather, R² 77-85 %) : NO₂ −3,3 %/an à météo égale le long du trafic ; une « hausse » des particules de +15 % en 2025 qui n'était que la météo (−2 % à météo égale) ; aucun effet net mesurable de la ZFE à ce stade ; note d'analyse de 3 pages.",
-   tech:['Python','DuckDB','dbt','R','rmweather'], repo:'projet-27-qualite-air-mel'},
-  {n:'26', cat:'engineer', title:'Migration Oracle → SQL Server (SSIS, Excel VBA)', tag:'Data Engineer', featured:true,
-   problem:"Une PME agroalimentaire migre le reporting de son ERP Oracle vers un entrepôt SQL Server ; son contrôle de gestion travaille dans Excel. Une migration n'est finie que si les chiffres arrivent intacts.",
-   result:"506/506 valeurs identiques entre Oracle et SQL Server ; la recette a démasqué une perte silencieuse de 17 % des commandes par la source ODBC de SSIS ; paquet SSIS incrémental (45 s complet, 3,5 s par jour), dimension client SCD2, classeur VBA actualisable avec export PDF.",
-   tech:['Oracle','PL/SQL','SQL Server','T-SQL','SSIS','VBA'], repo:'projet-26-migration-oracle-sqlserver'},
-  {n:'25', cat:'ai', title:'Agent IA sur BigQuery (Google ADK + Gemini)', tag:'IA / LLM', featured:true,
-   problem:"Un agent qui « parle à la base » est facile à montrer et difficile à croire : un SQL qui s'exécute n'est pas un chiffre juste.",
-   result:"9/10 puis 10/10 face à des valeurs de référence calculées en SQL : l'erreur (4 854 clients au lieu de 4 889) venait d'une règle métier mal bornée, corrigée et documentée. Lecture seule bloquée côté outil, 1 Go max par requête, couche sémantique LookML vérifiée contre les mêmes références.",
-   tech:['Google ADK','Gemini','BigQuery','LookML','Python'], repo:'projet-25-agent-ia-bigquery'},
-  {n:'23', cat:'analyst', title:'Activité des urgences en Hauts-de-France (R)', tag:'Data Analyst', featured:true,
-   problem:"Produire les indicateurs d'activité des urgences, fiabiliser les données transmises par les établissements et restituer aux décideurs.",
-   result:"1,99 M de passages en 2023 (−2,5 % vs 2019, Pas-de-Calais +8,1 %) ; taux de recours de 3 320 pour 10 000 habitants ; 64 services réels de la SAE rapprochés de la DREES ; contrôles qualité au format RPU national qui retrouvent exactement les 24 757 défauts injectés ; 18 rapports R Markdown et une application Shiny publiés par la CI.",
-   tech:['R','R Markdown','Shiny','testthat'], repo:'projet-23-urgences-hdf-r', demo:'https://valentinratigniet-byte.github.io/projet-23-urgences-hdf-r/'},
-  {n:'22', cat:'analyst', title:'Prix des logements de la métropole lilloise', tag:'Data Analyst', featured:true,
-   problem:"Ce bien est-il au prix du marché, compte tenu de ce qu'il est et de là où il est ? 73 271 ventes notariées réelles (DVF).",
-   result:"À bien égal, l'emplacement fait varier le prix de −30 % à +37 % ; baisse post-taux testée (−3,9 % / −7,1 %, p < 10⁻¹⁷).",
-   tech:['Python','statsmodels','Économétrie'], repo:'projet-22-prix-immobilier-mel', demo:'https://prix-immobilier-mel.streamlit.app/'},
-  {n:'01', cat:'analyst', title:'Analyse des ventes e-commerce (Olist)', tag:'Data Analyst',
-   problem:"Une baisse de CA constatée — qualité de service dégradée, ou autre chose ?",
-   result:"97 % des clients ne commandent qu'une fois — le vrai problème est la rétention, pas la qualité.",
-   tech:['SQL','Power BI'], repo:'projet-01-analyse-ventes-ecommerce'},
-  {n:'02', cat:'analyst', title:'Nettoyage & qualité de données (NYC 311)', tag:'Data Analyst',
-   problem:"50k incidents municipaux : villes mal saisies, catégories manquantes, dates aberrantes.",
-   result:"8/8 tests PASS — villes non standardisées 46 280 → 0.",
-   tech:['Python','Pandas'], repo:'projet-02-pipeline-nettoyage-qualite'},
-  {n:'03', cat:'analyst', title:'Suivi de prix de jeux vidéo + web app', tag:'Data Analyst',
-   problem:"Repérer les meilleures affaires jeux vidéo sans dataset propre existant.",
-   result:"App déployée sur Render, rafraîchissement quotidien automatisé.",
-   tech:['Python','Flask'], repo:'projet-03-scraper-prix-jeux-dashboard', demo:'https://projet-03-scraper-prix-jeux-dashboard.onrender.com'},
-  {n:'06', cat:'analyst', title:'Automatisation de reporting Excel', tag:'Data Analyst',
-   problem:"Un rapport Excel mensuel refait à la main à chaque fois.",
-   result:"~38 h/an gagnées, documenté et chiffré.",
-   tech:['Python','Streamlit'], repo:'projet-06-automatisation-reporting-excel'},
-  {n:'08', cat:'analyst', title:'Bibliothèque SQL analytique', tag:'Data Analyst',
-   problem:"Démontrer une maîtrise SQL au-delà du SELECT simple.",
-   result:"16 requêtes : fenêtres, cohortes, RFM, CTE récursive, commentées.",
-   tech:['PostgreSQL'], repo:'projet-08-sql-analytique'},
-  {n:'09', cat:'analyst', title:'Dashboard exécutif Power BI', tag:'Data Analyst',
-   problem:"Donner une vue fiable et unique de la performance commerciale.",
-   result:"17 mesures DAX (YoY/YTD/MoM), RLS, documentation in-situ.",
-   tech:['Power BI','DAX'], repo:'projet-09-dashboard-powerbi'},
-  {n:'15', cat:'ba', title:'Reporting de gestion — écarts Budget/Réel', tag:'Contrôle de gestion', featured:true,
-   problem:"« CA réel 70,3 M€, Budget 71,6 M€ » ne dit rien — vendu moins, moins cher, ou pas les bonnes catégories ?",
-   result:"Écart total −1,9 % expliqué département par département (méthode Prix/Volume/Mix).",
-   tech:['Python','PostgreSQL','Excel'], repo:'projet-15-reporting-ecarts-cg'},
-  {n:'16', cat:'ba', title:'Business case — investissement', tag:'Contrôle de gestion', featured:true,
-   problem:"Un fournisseur promet de réduire les annulations — combien ça vaut, à partir de quand ?",
-   result:"NPV +36 081 €, IRR 22,4 % — go conditionnel motivé par la sensibilité, pas un chiffre aveugle.",
-   tech:['Python','Streamlit'], repo:'projet-16-business-case-investissement', demo:'https://projet-16-business-case-investissement-data.streamlit.app/'},
-  {n:'17', cat:'ba', title:'Rentabilité produit/client — ABC costing', tag:'Contrôle de gestion',
-   problem:"Un produit rentable en marge brute peut détruire de la valeur une fois les coûts indirects alloués.",
-   result:"9 produits sur 2000 à marge nette négative, invisible dans une répartition au prorata du CA.",
-   tech:['Python','PostgreSQL'], repo:'projet-17-rentabilite-produit-client'},
-  {n:'07', cat:'engineer', title:'Base de données e-commerce', tag:'Data Engineer',
-   problem:"Construire un socle opérationnel réutilisable par tous les autres projets.",
-   result:"Requêtes ~26× plus rapides, base réutilisée par 6 autres projets.",
-   tech:['PostgreSQL','Docker'], repo:'projet-07-base-ecommerce'},
-  {n:'04', cat:'engineer', title:'Entrepôt de données multi-sources', tag:'Data Engineer',
-   problem:"Croiser 3 sources hétérogènes sans infra cloud.",
-   result:"10 modèles dbt, 11 tests PASS, DuckDB local.",
-   tech:['DuckDB','dbt'], repo:'projet-04-entrepot-donnees-etl'},
-  {n:'10', cat:'engineer', title:'Pipeline ELT automatisé', tag:'Data Engineer',
-   problem:"Automatiser la chaîne source → entrepôt sans tout recharger à chaque fois.",
-   result:"28 tests dbt PASS, +928 lignes incrémentales, 0 doublon au 2ᵉ passage.",
-   tech:['dbt','Prefect'], repo:'projet-10-pipeline-elt'},
-  {n:'11', cat:'engineer', title:'Gouvernance & qualité des données', tag:'Data Engineer',
-   problem:"Sans gouvernance, personne ne sait ce que signifie une colonne.",
-   result:"28 tests qualité PASS, ownership et SLA documentés par table.",
-   tech:['dbt'], repo:'projet-11-gouvernance'},
-  {n:'14', cat:'engineer', title:'Filiation — traçabilité interactive', tag:'Data Engineer', featured:true,
-   problem:"Le lignage dbt est exact mais lu par des data engineers, pas par « d'où vient ce chiffre ? »",
-   result:"13 nœuds réels, 28 tests dbt affichés avec leur statut, lecture seule.",
-   tech:['dbt','JavaScript'], repo:'projet-14-filiation'},
-  {n:'12', cat:'engineer', title:'Dédoublonnage & golden record', tag:'Data Engineer',
-   problem:"Deux sources clients avec doublons, fautes de frappe, aucun identifiant fiable.",
-   result:"1280 → 813 golden records, précision 97,2 % / rappel 95,9 %.",
-   tech:['Python','rapidfuzz'], repo:'projet-12-nettoyage-standardisation-dedoublonnage'},
-  {n:'13', cat:'engineer', title:'Entrepôt central BigQuery', tag:'Data Engineer', featured:true,
-   problem:"La modélisation du Projet 09 tient-elle hors d'un environnement local ?",
-   result:"12/12 tests dbt PASS, IAM à privilège minimal, même étoile dans le cloud.",
-   tech:['BigQuery','dbt','Power BI'], repo:'projet-13-entrepot-central-bigquery'},
-  {n:'18', cat:'engineer', title:'Monitoring Eco2mix — infra live', tag:'Data Engineer', featured:true,
-   problem:"Aucun projet précédent ne prouve savoir exploiter une infra en prod sur un flux temps réel.",
-   result:"Pipeline qui tourne tout seul depuis le déploiement, RLS testée 6/6 cas réels.",
-   tech:['Python','Supabase','n8n','dbt'], repo:'projet-18-monitoring-energie-rte', demo:'https://valentinratigniet-byte.github.io/projet-18-monitoring-energie-rte/'},
-  {n:'19', cat:'engineer', title:'Plateforme data d\'entreprise', tag:'Data Engineer', featured:true,
-   problem:"Aucun projet précédent ne fait cohabiter plusieurs domaines métier hétérogènes dans un entrepôt gouverné.",
-   result:"51/51 tests dbt, réconciliation Factur-X 91 % structuré vs 44 % non structuré.",
-   tech:['dbt','PostgreSQL','SQL Server','MySQL','Airflow'], repo:'projet-19-plateforme-entreprise'},
-  {n:'20', cat:'engineer', title:'Pilotage de projets — Databricks', tag:'Data Engineer',
-   problem:"Une offre Data Engineer Azure Databricks/PySpark : prouver chaque compétence demandée par une réalisation.",
-   result:"Pipeline PySpark sur Databricks, 10 contrôles qualité, mapping offre → réalisations.",
-   tech:['PySpark','Databricks','Power BI','Azure DevOps'], repo:'projet-20-pilotage-projets-databricks'},
-  {n:'21', cat:'engineer', title:'Intégrer Power BI dans un transporteur', tag:'Data Engineer', featured:true,
-   problem:"Un Power BI qui interroge 6 systèmes de production en direct : lent, fragile, des chiffres qui divergent d'un rapport à l'autre.",
-   result:"Entrepôt DuckDB + dbt incrémental, parité DAX 2 213 valeurs / 0 écart, 23 rapports de pilotage par sujet.",
-   tech:['DuckDB','dbt','Power BI','n8n'], repo:'projet-21-entrepot-transport'},
-  {n:'', cat:'engineer', title:'Data platform — contrôle de gestion', tag:'Data Engineer',
-   problem:"Simuler de bout en bout la data platform et le DataOps d'une entreprise multi-millions d'euros.",
-   result:"10 sprints menés à terme : entrepôt PostgreSQL, dbt, n8n, tableaux de bord, déployé sur GCP.",
-   tech:['dbt','PostgreSQL','n8n','GCP'], repo:'data-platform-controle-gestion'},
-  {n:'05', cat:'ai', title:'Assistant d\'analyse financière (RAG/LLM)', tag:'IA / LLM', featured:true,
-   problem:"Un LLM seul hallucine des chiffres financiers plausibles mais faux.",
-   result:"Rappel de récupération 100 % (7/7), citations obligatoires, refus explicite mesuré.",
-   tech:['Python','Claude API','Streamlit'], repo:'projet-05-assistant-analyse-financiere-rag'},
-];
-
-const CATS = [
-  {key:'all', label:'Tout'},
-  {key:'analyst', label:'Data Analyst'},
-  {key:'ba', label:'Contrôle de gestion'},
-  {key:'engineer', label:'Data Engineer'},
-  {key:'ai', label:'IA / ML'},
-];
-const CAT_VAR = {analyst:'--cat-analyst', ba:'--cat-ba', engineer:'--cat-engineer', ai:'--cat-ai'};
-
-const filtersEl = document.getElementById('filters');
-const gridEl = document.getElementById('grid');
-const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-function countOf(key){ return key==='all' ? PROJECTS.length : PROJECTS.filter(p=>p.cat===key).length; }
-
-function renderFilters(){
-  filtersEl.innerHTML = CATS.map((c,i) => `
-    <button class="filter-btn ${i===0?'active':''}" data-cat="${c.key}"
-      style="${c.key!=='all' ? `--catcolor:var(${CAT_VAR[c.key]})` : ''}">
-      ${c.key!=='all' ? '<span class="dot"></span>' : ''}${c.label}
-      <span class="count">${countOf(c.key)}</span>
-    </button>`).join('');
-}
-
-function render(cat){
-  gridEl.innerHTML = PROJECTS
-    .filter(p => cat === 'all' || p.cat === cat)
-    .map((p,i) => `
-      <div class="pcard ${p.featured ? 'featured' : ''} ${reduced?'':'enter'}" style="--catcolor:var(${CAT_VAR[p.cat]}); animation-delay:${reduced?0:Math.min(i*18,150)}ms">
-        <div class="pcard-top">
-          <span class="pcard-num mono">${p.n ? 'Projet ' + p.n : 'Hors série'}</span>
-          ${p.featured ? '<span class="featured-pill">★ vedette</span>' : ''}
-        </div>
-        <span class="cat-tag">${p.tag}</span>
-        <h3>${p.title}</h3>
-        <p>${p.problem}</p>
-        <p class="result">${p.result}</p>
-        <div class="pcard-tech">${p.tech.map(t => `<span>${t}</span>`).join('')}</div>
-        <div class="pcard-links">
-          <a href="https://github.com/valentinratigniet-byte/${p.repo}" target="_blank" rel="noopener">Repo ↗</a>
-          ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener">Démo live ↗</a>` : ''}
-        </div>
-      </div>
-    `).join('');
-}
-
-renderFilters();
-render('all');
-
-filtersEl.addEventListener('click', e => {
-  const btn = e.target.closest('.filter-btn');
-  if(!btn) return;
-  filtersEl.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  render(btn.dataset.cat);
-});
-
-/* ---- scroll progress ---- */
-const progressEl = document.getElementById('progress');
-function onScroll(){
-  const h = document.documentElement;
-  const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
-  progressEl.style.width = scrolled + '%';
-  document.getElementById('totop').classList.toggle('show', h.scrollTop > 600);
-}
-document.addEventListener('scroll', onScroll, {passive:true});
-onScroll();
-
-/* ---- scroll-spy nav ---- */
-const navLinks = [...document.querySelectorAll('#navlinks a')];
-const secs = ['ecosysteme','projets','pratiques','contact'].map(id => document.getElementById(id));
-const spy = new IntersectionObserver((entries) => {
-  entries.forEach(en => {
-    if(en.isIntersecting){
-      navLinks.forEach(a => a.classList.toggle('active', a.dataset.sec === en.target.id));
-    }
-  });
-}, {rootMargin:'-40% 0px -50% 0px'});
-secs.forEach(s => s && spy.observe(s));
-
-/* ---- reveal on scroll ---- */
-const revealEls = document.querySelectorAll('.reveal');
-if(reduced){
-  revealEls.forEach(el => el.classList.add('in'));
-} else {
-  const ro = new IntersectionObserver((entries) => {
-    entries.forEach(en => { if(en.isIntersecting){ en.target.classList.add('in'); ro.unobserve(en.target); } });
-  }, {threshold:.15});
-  revealEls.forEach(el => ro.observe(el));
-}
-
-/* Stats are static in the HTML on purpose -- correct at rest, no count-up
-   that could show a wrong intermediate number if a preview/crawler grabs
-   the page before a JS animation finishes. */
-
-/* ---- hero network canvas ---- */
+document.documentElement.classList.add('js');
 (function(){
-  const canvas = document.getElementById('netcanvas');
-  const ctx = canvas.getContext('2d');
-  let w,h,dots=[];
-  const N = reduced ? 0 : 46;
+  /* Onglets par métier ; l'adresse #controle-gestion, #data-analyst... ouvre directement le bon onglet */
+  const liste = document.querySelector('[role=tablist]');
+  const tabs = [...liste.querySelectorAll('[role=tab]')];
+  const panneaux = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
+  function choisir(i, focus){
+    tabs.forEach((t, j) => { t.setAttribute('aria-selected', i === j); t.tabIndex = i === j ? 0 : -1; panneaux[j].hidden = i !== j; });
+    if(focus) tabs[i].focus();
+  }
+  liste.hidden = false;
+  tabs.forEach((t, i) => t.addEventListener('click', () => { choisir(i); history.replaceState(null, '', '#' + panneaux[i].id); }));
+  liste.addEventListener('keydown', ev => {
+    const i = tabs.indexOf(document.activeElement), n = tabs.length;
+    const k = {ArrowRight: (i + 1) % n, ArrowLeft: (i - 1 + n) % n, Home: 0, End: n - 1}[ev.key];
+    if(k !== undefined){ ev.preventDefault(); choisir(k, true); }
+  });
+  function depuisAdresse(){
+    const i = panneaux.findIndex(p => '#' + p.id === location.hash);
+    choisir(Math.max(i, 0));
+    if(i >= 0) document.getElementById('metiers').scrollIntoView();
+  }
+  window.addEventListener('hashchange', depuisAdresse);
+  depuisAdresse();
 
-  function styleColor(name, fallback){
-    return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
+  /* Filtres de l'index des projets */
+  const filtres = document.querySelector('.filtres');
+  const projets = [...document.querySelectorAll('.projet')];
+  const boutons = [...filtres.querySelectorAll('button')];
+  boutons.forEach(b => {
+    const f = b.dataset.filtre;
+    b.insertAdjacentHTML('beforeend', `<span class="n">${f === 'tout' ? projets.length : projets.filter(p => p.dataset.cat.split(' ').includes(f)).length}</span>`);
+  });
+  function filtrer(f){
+    boutons.forEach(b => b.setAttribute('aria-pressed', b.dataset.filtre === f));
+    projets.forEach(p => p.hidden = f !== 'tout' && !p.dataset.cat.split(' ').includes(f));
   }
-
-  function resize(){
-    const wrap = canvas.parentElement;
-    w = canvas.width = wrap.clientWidth * devicePixelRatio;
-    h = canvas.height = wrap.clientHeight * devicePixelRatio;
-    canvas.style.width = wrap.clientWidth+'px';
-    canvas.style.height = wrap.clientHeight+'px';
-  }
-  function init(){
-    dots = Array.from({length:N}, () => ({
-      x: Math.random()*w, y: Math.random()*h,
-      vx: (Math.random()-0.5)*0.25*devicePixelRatio, vy: (Math.random()-0.5)*0.25*devicePixelRatio,
-      r: (Math.random()*1.6+1)*devicePixelRatio
-    }));
-  }
-  function frame(){
-    if(!reduced) requestAnimationFrame(frame);
-    ctx.clearRect(0,0,w,h);
-    const petrol = styleColor('--accent','#137A8B');
-    const amber = styleColor('--amber','#E4A93C');
-    for(const d of dots){
-      d.x += d.vx; d.y += d.vy;
-      if(d.x<0||d.x>w) d.vx*=-1;
-      if(d.y<0||d.y>h) d.vy*=-1;
-    }
-    for(let i=0;i<dots.length;i++){
-      for(let j=i+1;j<dots.length;j++){
-        const a=dots[i], b=dots[j];
-        const dist = Math.hypot(a.x-b.x, a.y-b.y);
-        const max = 150*devicePixelRatio;
-        if(dist < max){
-          ctx.strokeStyle = petrol;
-          ctx.globalAlpha = (1 - dist/max) * 0.16;
-          ctx.lineWidth = devicePixelRatio;
-          ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
-        }
-      }
-    }
-    ctx.globalAlpha = 1;
-    dots.forEach((d,i) => {
-      ctx.fillStyle = i % 9 === 0 ? amber : petrol;
-      ctx.globalAlpha = i % 9 === 0 ? 0.55 : 0.32;
-      ctx.beginPath(); ctx.arc(d.x,d.y,d.r,0,Math.PI*2); ctx.fill();
-    });
-    ctx.globalAlpha = 1;
-  }
-  if(N>0){
-    resize(); init(); frame();
-    window.addEventListener('resize', () => { resize(); init(); });
-  }
+  filtres.hidden = false;
+  filtres.addEventListener('click', ev => { const b = ev.target.closest('button'); if(b) filtrer(b.dataset.filtre); });
+  document.querySelectorAll('[data-filtre]:not(button)').forEach(a => a.addEventListener('click', () => filtrer(a.dataset.filtre)));
 })();
 </script>
 </body>
