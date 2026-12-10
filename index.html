@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="hIHVll_koOUKK9IiY8bpHKhoCjGuho9A2og-G_AI2Wk">
 <title>Valentin Ratigniet — Contrôle de gestion et data</title>
-<meta name="description" content="Contrôle de gestion, data analyst, business analyst, data engineer : 34 projets publiés, chacun avec un résultat vérifié. Master 2, 15 mois d'alternance.">
+<meta name="description" content="Contrôle de gestion, data analyst, business analyst, data engineer : 35 projets publiés, chacun avec un résultat vérifié. Master 2, 15 mois d'alternance.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Valentin Ratigniet — Contrôle de gestion et data">
-<meta property="og:description" content="34 projets publiés, chacun avec sa question métier, sa méthode et un résultat vérifié.">
+<meta property="og:description" content="35 projets publiés, chacun avec sa question métier, sa méthode et un résultat vérifié.">
 <meta property="og:url" content="https://valentinratigniet-byte.github.io/">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:image" content="https://valentinratigniet-byte.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Valentin Ratigniet, Data Analyst / Data Engineer, 34 projets">
+<meta property="og:image:alt" content="Valentin Ratigniet, Data Analyst / Data Engineer, 35 projets">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://valentinratigniet-byte.github.io/">
 <script type="application/ld+json">
@@ -159,11 +159,11 @@ footer .legal{font-size:.9375rem;color:var(--gris)}
     <p class="titre">Contrôle de gestion et data : je construis les outils de pilotage dont je me sers.</p>
     <p class="lede">Diplômé d'un Master 2 en économie appliquée et fort de 15 mois d'alternance comme Business Analyst
       dans le transport, je cherche un premier poste en contrôle de gestion, data analyse ou business analyse.
-      Chacun de mes 34 projets publiés part d'une question métier et se termine par un résultat vérifié.</p>
+      Chacun de mes 35 projets publiés part d'une question métier et se termine par un résultat vérifié.</p>
     <ul class="faits">
       <li><strong>Master 2</strong> Économie appliquée, mention Bien</li>
       <li><strong>15 mois</strong> d'alternance, Groupe Delcroix</li>
-      <li><strong>34 projets</strong> publiés, 33 testés en intégration continue</li>
+      <li><strong>35 projets</strong> publiés, 34 testés en intégration continue</li>
       <li><strong>Métropole lilloise</strong> ou télétravail</li>
     </ul>
     <div class="actions">
@@ -231,6 +231,14 @@ footer .legal{font-size:.9375rem;color:var(--gris)}
     <section class="panneau" id="data-analyst" role="tabpanel" aria-labelledby="tab-data-analyst" tabindex="-1">
       <h3>Data Analyst</h3>
       <p class="intro">Des questions concrètes posées à des données réelles et publiques, des chiffres recoupés par un second calcul, et des résultats présentés pour quelqu&#x27;un qui doit décider.</p>
+      <article class="vedette">
+        <p class="chiffre"><span class="fig">90</span> <span class="leg">cas prioritaires sur 60 430 couples acheteur × titulaire, chacun avec ses signaux et l&#x27;explication innocente à écarter</span></p>
+        <div>
+          <h4><span class="num">Projet 34</span> Signaux de fraude dans les marchés publics (graphe Neo4j)</h4>
+          <p>123 432 marchés publics réels des Hauts-de-France, les entreprises et leurs dirigeants dans un graphe Neo4j. Six requêtes Cypher cherchent les signaux connus : dirigeant commun entre concurrents, société créée juste avant le marché, marchés juste sous le seuil…</p>
+          <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-34-graphe-fraude">Code et documentation<span class="vh"> du projet 34</span></a></p>
+        </div>
+      </article>
       <article class="vedette">
         <p class="chiffre"><span class="fig">360 129</span> <span class="leg">sessions réelles d&#x27;une boutique en ligne : entonnoir, tracking recetté, A/B test lu</span></p>
         <div>
@@ -359,7 +367,7 @@ footer .legal{font-size:.9375rem;color:var(--gris)}
   </section>
 
   <section class="bloc" id="projets" aria-labelledby="h-projets">
-    <h2 id="h-projets">Tous les projets<small>34 projets numérotés et un projet hors série. Chaque ligne s'ouvre sur la question posée et le résultat obtenu.</small></h2>
+    <h2 id="h-projets">Tous les projets<small>35 projets numérotés et un projet hors série. Chaque ligne s'ouvre sur la question posée et le résultat obtenu.</small></h2>
     <div>
       <div class="filtres" role="group" aria-label="Filtrer par métier" hidden>
         <button type="button" data-filtre="tout" aria-pressed="true">Tous</button>
@@ -440,6 +448,15 @@ footer .legal{font-size:.9375rem;color:var(--gris)}
         <p><strong>Résultat.</strong> Entrepôt DuckDB + dbt incrémental, parité DAX 2 213 valeurs / 0 écart, 23 rapports de pilotage par sujet.</p>
         <p class="outils">DuckDB · dbt · Power BI · n8n</p>
         <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-21-entrepot-transport">Code et documentation<span class="vh"> du projet 21</span></a></p>
+      </div>
+    </details>
+    <details class="projet" data-cat="da">
+      <summary><span class="num">Projet 34</span><span class="titre">Signaux de fraude dans les marchés publics (graphe Neo4j)</span><span class="tag">Data Analyst</span></summary>
+      <div class="corps">
+        <p><strong>Question.</strong> Une cellule anti-fraude ne peut pas relire 123 432 marchés publics. Quels couples acheteur × titulaire méritent qu&#x27;un analyste y passe une heure, et pourquoi ?</p>
+        <p><strong>Résultat.</strong> Marchés publics (DECP), Sirene et dirigeants (RNE) dans un graphe Neo4j rapproché de la source à l&#x27;euro près. Six signaux en Cypher, testés en CI sur un graphe connu, donnent une file de 2 742 cas dont 90 prioritaires. Le motif dominant : deux petites entreprises au même dirigeant et à la même adresse, gagnantes chez le même acheteur. Fiches de cas pseudonymisées, qui commencent par l&#x27;explication innocente.</p>
+        <p class="outils">Neo4j · Cypher · Python · DuckDB · open data · GitHub Actions</p>
+        <p class="liens"><a href="https://github.com/valentinratigniet-byte/projet-34-graphe-fraude">Code et documentation<span class="vh"> du projet 34</span></a></p>
       </div>
     </details>
     <details class="projet" data-cat="da">
@@ -725,7 +742,7 @@ footer .legal{font-size:.9375rem;color:var(--gris)}
           <td><p>Les projets se réutilisent : la base du projet 07 alimente l'analyse SQL, le tableau de bord Power BI, le pipeline dbt,
             la gouvernance, l'entrepôt BigQuery et l'outil de traçabilité. Le même modèle en étoile tourne en local et dans le cloud.</p></td></tr>
         <tr><th scope="row">Des pratiques d'équipe</th>
-          <td><p>Un dépôt par projet, documenté ; 33 dépôts sur 34 rejouent leurs tests à chaque modification (GitHub Actions) ;
+          <td><p>Un dépôt par projet, documenté ; 34 dépôts sur 35 rejouent leurs tests à chaque modification (GitHub Actions) ;
             aucun secret dans le code ; comptes de service à droits minimaux ; environnements reproductibles (Docker, venv).</p></td></tr>
         <tr><th scope="row">L'IA, dite clairement</th>
           <td><p>Ce portfolio a été construit avec un assistant de code (Claude Code), et c'est visible dans les commits. Je m'en sers

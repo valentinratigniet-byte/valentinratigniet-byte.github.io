@@ -25,12 +25,12 @@ Obtenir un entretien pour un premier poste (CDI) en contrôle de gestion, data a
 
 ## Positioning
 
-Profil hybride finance et data : Master 2 Économie appliquée (Université de Lille, mention Bien, 2026) et 15 mois d'alternance Business Analyst au Groupe Delcroix (transport et logistique, août 2025 à octobre 2026), plus 34 projets publiés, avec code, documentation, tests et CI vérifiée (33 sur 34). Un contrôleur de gestion qui construit lui-même ses outils, ou un analyste data qui comprend la finance.
+Profil hybride finance et data : Master 2 Économie appliquée (Université de Lille, mention Bien, 2026) et 15 mois d'alternance Business Analyst au Groupe Delcroix (transport et logistique, août 2025 à octobre 2026), plus 35 projets publiés, avec code, documentation, tests et CI vérifiée (34 sur 35). Un contrôleur de gestion qui construit lui-même ses outils, ou un analyste data qui comprend la finance.
 
 ## Capabilities and Constraints
 
 - Vitrine par métier, dans cet ordre : Contrôle de gestion, Data Analyst, Business Analyst, Data Engineer ; chaque métier a son lien direct (ancre) à mettre dans les lettres.
-- Les 34 projets restent tous accessibles.
+- Les 35 projets restent tous accessibles.
 - Bouton de téléchargement du CV (PDF sans numéro de téléphone).
 - Photo : Valentin en fournira une plus tard ; prévoir l'emplacement sans l'inventer.
 - Pas d'outil de mesure d'audience ni de cookie (donc pas de bandeau de consentement).
@@ -44,7 +44,7 @@ Profil hybride finance et data : Master 2 Économie appliquée (Université de L
 
 ## Evidence on Hand
 
-Les README et résultats des 34 dépôts publics ; le CV ; les chiffres clés déjà affichés dans les cartes de projets. Aucun témoignage ni recommandation à ce jour : n'en inventer aucun.
+Les README et résultats des 35 dépôts publics ; le CV ; les chiffres clés déjà affichés dans les cartes de projets. Aucun témoignage ni recommandation à ce jour : n'en inventer aucun.
 
 ## Accessibility & Inclusion
 
